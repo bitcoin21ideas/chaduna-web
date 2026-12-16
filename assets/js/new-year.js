@@ -9,115 +9,72 @@
     const fragment = '#new-year';
     const price = '250 ₾';
     const lang = document.documentElement.lang;
+    const dishes = [
+        'salmon caviar platter',
+        'dressed herring salad',
+        'glazed carrots with beet chips and celery',
+        'braised beef cheeks with brussels sprouts',
+        '‘prosecco’ panna cotta with pistachio'
+    ];
     const copy = {
         en: {
             title: 'new year’s eve dinner', day: '31 december', shortDay: '31 dec', count: '5 courses', unit: 'per person',
-            dishes: [
-                'salmon caviar platter',
-                'dressed herring salad',
-                'glazed carrots with beet chips and celery',
-                'braised beef cheeks with brussels sprouts',
-                '‘prosecco’ panna cotta with pistachio'
-            ],
+            schedule: 'start at 21:00 · vinyl selection',
+            wine: 'a bottle of sparkling wine for each table',
             close: 'close', book: 'book for 31 december', hint: 'choose “special event” in the booking form.'
         },
         ru: {
             title: 'новогодний ужин', day: '31 декабря', count: '5 блюд', unit: 'с человека',
-            dishes: [
-                'плато с икрой лосося',
-                'сельдь под шубой',
-                'глазированная морковь со свекольными чипсами и сельдереем',
-                'томлёные говяжьи щёчки с брюссельской капустой',
-                'панна-котта с просекко и фисташками'
-            ],
+            schedule: 'начало в 21:00 · музыка с винила',
+            wine: 'каждому столику – бутылка игристого',
             close: 'закрыть', book: 'забронировать на 31 декабря', hint: 'в форме выберите «special event».'
         },
         ka: {
             title: 'საახალწლო ვახშამი', day: '31 დეკემბერი', count: '5 კერძი', unit: 'ერთ ადამიანზე',
-            dishes: [
-                'ორაგულის ხიზილალის დაფა',
-                'სალათა „შუბა“',
-                'გლაზირებული სტაფილო, ჭარხლის ჩიფსებითა და ნიახურით',
-                'მოთუშული საქონლის ლოყები ბრიუსელის კომბოსტოთი',
-                '„პროსეკოს“ პანა-კოტა ფისტათი'
-            ],
+            schedule: 'დასაწყისი 21:00 · მუსიკა ვინილზე',
+            wine: 'თითოეულ მაგიდას თითო ბოთლი ცქრიალა ღვინო',
             close: 'დახურვა', book: 'დაჯავშნეთ 31 დეკემბრისთვის', hint: 'ფორმაში აირჩიეთ „special event“.'
         },
         de: {
             title: 'silvestermenü', day: '31. dezember', count: '5 gänge', unit: 'pro person',
-            dishes: [
-                'platte mit lachskaviar',
-                'heringssalat im pelzmantel',
-                'glasierte karotten mit rote-bete-chips und sellerie',
-                'geschmorte rinderbäckchen mit rosenkohl',
-                'prosecco-pannacotta mit pistazien'
-            ],
+            schedule: 'beginn um 21:00 · musik vom vinyl',
+            wine: 'eine flasche schaumwein pro tisch',
             close: 'schließen', book: 'für den 31. dezember reservieren', hint: 'im formular „special event“ auswählen.'
         },
         es: {
             title: 'cena de nochevieja', day: '31 de diciembre', count: '5 platos', unit: 'por persona',
-            dishes: [
-                'tabla de huevas de salmón',
-                'ensalada de arenque en capas',
-                'zanahorias glaseadas con chips de remolacha y apio',
-                'carrilleras de res estofadas con coles de bruselas',
-                'panna cotta de prosecco con pistachos'
-            ],
+            schedule: 'inicio a las 21:00 · música en vinilo',
+            wine: 'una botella de vino espumoso por mesa',
             close: 'cerrar', book: 'reservar para el 31 de diciembre', hint: 'elige «special event» en el formulario.'
         },
         fr: {
             title: 'dîner du réveillon', day: '31 décembre', count: '5 plats', unit: 'par personne',
-            dishes: [
-                'plateau d’œufs de saumon',
-                'salade de hareng en fourrure',
-                'carottes glacées, chips de betterave et céleri',
-                'joues de bœuf braisées aux choux de bruxelles',
-                'panna cotta au prosecco et aux pistaches'
-            ],
+            schedule: 'début à 21:00 · sélection vinyle',
+            wine: 'une bouteille de vin pétillant par table',
             close: 'fermer', book: 'réserver pour le 31 décembre', hint: 'choisissez « special event » dans le formulaire.'
         },
         it: {
             title: 'cenone di capodanno', day: '31 dicembre', count: '5 portate', unit: 'a persona',
-            dishes: [
-                'tagliere con uova di salmone',
-                'insalata di aringhe in pelliccia',
-                'carote glassate con chips di barbabietola e sedano',
-                'guance di manzo brasate con cavoletti di bruxelles',
-                'panna cotta al prosecco con pistacchi'
-            ],
+            schedule: 'inizio alle 21:00 · musica su vinile',
+            wine: 'una bottiglia di spumante per tavolo',
             close: 'chiudi', book: 'prenota per il 31 dicembre', hint: 'seleziona “special event” nel modulo.'
         },
         tr: {
             title: 'yılbaşı yemeği', day: '31 aralık', count: '5 çeşit', unit: 'kişi başı',
-            dishes: [
-                'somon havyarı tabağı',
-                'kürk mantolu ringa balığı salatası',
-                'glazelenmiş havuç, yanında pancar cipsi ve kereviz',
-                'brüksel lahanasıyla ağır ateşte pişirilmiş dana yanağı',
-                'antep fıstıklı prosecco panna cotta'
-            ],
+            schedule: 'başlangıç 21:00 · plak seçkisi',
+            wine: 'her masaya bir şişe köpüklü şarap',
             close: 'kapat', book: '31 aralık için yer ayırtın', hint: 'formda “special event” seçeneğini seçin.'
         },
         zh: {
             title: '跨年晚宴', day: '12月31日', count: '5 道菜', unit: '每位',
-            dishes: [
-                '三文鱼籽拼盘',
-                '俄式千层鲱鱼沙拉',
-                '挂汁胡萝卜配甜菜脆片和芹菜',
-                '慢炖牛脸颊肉配抱子甘蓝',
-                '普罗塞克起泡酒意式奶冻配开心果'
-            ],
+            schedule: '21:00 开始 · 黑胶唱片精选',
+            wine: '每桌一瓶起泡酒',
             close: '关闭', book: '预订12月31日晚宴', hint: '请在预订表中选择“special event”。'
         },
         ar: {
             title: 'عشاء ليلة رأس السنة', day: '31 ديسمبر', count: '5 أطباق', unit: 'للشخص الواحد',
-            dishes: [
-                'طبق كافيار السلمون',
-                'سلطة الرنجة بطبقات الخضار',
-                'جزر مزجّج مع الكرفس ورقائق الشمندر',
-                'خدود بقر مطهوة ببطء مع كرنب بروكسل',
-                'بانا كوتا بالبروسيكو والفستق'
-            ],
+            schedule: 'البداية الساعة 21:00 · موسيقى من أسطوانات الفينيل',
+            wine: 'زجاجة نبيذ فوار لكل طاولة',
             close: 'إغلاق', book: 'احجز ليوم 31 ديسمبر', hint: 'اختر «special event» في نموذج الحجز.'
         }
     }[lang];
@@ -138,7 +95,8 @@
     invite.setAttribute('aria-haspopup', 'dialog');
     invite.innerHTML = `
         <span>${copy.title}</span>
-        <small>${copy.shortDay || copy.day} · ${details}</small>`;
+        <small>${copy.shortDay || copy.day} · ${details}</small>
+        <small>${copy.schedule}</small>`;
     target.before(invite);
 
     const dialog = document.createElement('dialog');
@@ -153,7 +111,9 @@
                 </svg>
             </button>
             <p><time datetime="2026-12-31">${date}</time> · ${rate}</p>
-            <ul role="list">${copy.dishes.map(dish => `<li>${dish}</li>`).join('')}</ul>
+            <p>${copy.schedule}</p>
+            <ul role="list" lang="en" dir="ltr">${dishes.map(dish => `<li>${dish}</li>`).join('')}</ul>
+            <p class="dinner-wine">${copy.wine}</p>
             <a class="book-btn" href="/reserve.html#booking-form" data-track="New-Year-Booking">${copy.book}</a>
             <p class="dinner-hint">${copy.hint}</p>
         </div>`;

@@ -88,7 +88,7 @@ test('New Year dinner opens once across home languages and stays available by re
     const page = await dinnerPage(t);
     await page.goto('/');
     const banner = page.getByRole('button', { name: /new year’s eve dinner/ });
-    assert.match(await banner.innerText(), /31 dec · 5 courses · 250\s*₾\s*$/);
+    assert.match(await banner.innerText(), /31 dec · 5 courses · 250\s*₾\s+start at 21:00 · vinyl selection$/);
     assert.equal(await banner.locator('svg').count(), 0);
     const offer = page.getByRole('dialog');
     await page.clock.fastForward(1500);
@@ -104,7 +104,7 @@ test('New Year dinner opens once across home languages and stays available by re
     await page.clock.fastForward(4000);
     assert.ok(await offer.isHidden());
     const invite = page.getByRole('button', { name: /новогодний ужин/i });
-    assert.match(await invite.innerText(), /31 декабря · 5 блюд · 250\s*₾\s*$/);
+    assert.match(await invite.innerText(), /31 декабря · 5 блюд · 250\s*₾\s+начало в 21:00 · музыка с винила$/);
     await invite.click();
     assert.match(await offer.innerText(), /250\s*₾ с человека/);
     assert.match(await offer.innerText(), /special event/);
@@ -129,25 +129,33 @@ test('New Year menu shows the course count and keeps per-person pricing in the d
     await page.clock.fastForward(4000);
     const invite = page.getByRole('button', { name: /new year/ });
     assert.ok(await invite.isVisible());
-    assert.match(await invite.innerText(), /31 dec · 5 courses · 250\s*₾\s*$/);
+    assert.match(await invite.innerText(), /31 dec · 5 courses · 250\s*₾\s+start at 21:00 · vinyl selection$/);
     assert.equal(await invite.locator('svg').count(), 0);
     await invite.click();
     assert.match(await page.getByRole('dialog').innerText(), /250\s*₾ per person/);
 });
 
-test('New Year dishes stay lowercase in all menu languages', async t => {
+test('New Year dishes stay in English with localized details in every menu', async t => {
     const page = await dinnerPage(t);
     for (const lang of ['en', 'ru', 'ka', 'de', 'es', 'fr', 'it', 'tr', 'zh', 'ar']) {
         await page.goto('/menus/menu_' + lang + '.html');
-        await page.getByRole('button', { name: /250/ }).click();
+        const invitation = page.getByRole('button', { name: /250/ });
+        const schedule = (await invitation.innerText()).split('\n').at(-1);
+        assert.match(schedule, /21:00.*·.*\S/, lang);
+        await invitation.click();
         const dialog = page.getByRole('dialog');
         assert.doesNotMatch(await dialog.innerText(), /\p{Lu}/u, lang);
         const dishes = await dialog.getByRole('listitem').allInnerTexts();
-        assert.equal(dishes.length, 5, lang);
-        for (const dish of dishes) {
-            assert.ok(dish.trim(), lang);
-            assert.doesNotMatch(dish, /\p{Lu}/u, lang + ' ' + dish);
-        }
+        assert.ok((await dialog.innerText()).includes(schedule), lang);
+        const wine = await dialog.locator('ul + p:has(+ a)').allInnerTexts();
+        assert.equal(wine.length, 1, lang);
+        assert.ok(wine[0].trim() && !(await invitation.innerText()).includes(wine[0]), lang);
+        if (lang === 'en') assert.equal(wine[0], 'a bottle of sparkling wine for each table');
+        if (lang === 'ru') assert.equal(wine[0], 'каждому столику – бутылка игристого');
+        assert.deepEqual(dishes, [
+            'salmon caviar platter', 'dressed herring salad', 'glazed carrots with beet chips and celery',
+            'braised beef cheeks with brussels sprouts', '‘prosecco’ panna cotta with pistachio'
+        ], lang);
     }
 });
 
@@ -159,7 +167,8 @@ test('New Year dinner leaves the menu and booking form accessible until requeste
         const offer = page.getByRole('dialog');
         assert.ok(await offer.isHidden());
         await page.getByRole('button', { name: /250/ }).click();
-        assert.match(await offer.innerText(), path.includes('menu_ka') ? /ორაგულის ხიზილალის დაფა/ : /salmon caviar/);
+        assert.match(await offer.innerText(), /salmon caviar/);
+        assert.match(await offer.innerText(), path.includes('menu_ka') ? /საახალწლო ვახშამი/ : /vinyl selection/);
         await offer.getByRole('link').click();
         await page.waitForURL('/reserve.html#booking-form');
         assert.ok(await offer.isHidden());

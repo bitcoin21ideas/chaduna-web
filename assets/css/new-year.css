@@ -17,7 +17,8 @@
 }
 
 .new-year-invite small {
-    display: inline-block;
+    display: block;
+    margin-top: 3px;
     font-size: 17px;
 }
 
@@ -50,11 +51,6 @@ body[data-page="reserve"] .new-year-invite {
     margin-top: 16px;
 }
 
-body:not(.landing) .new-year-invite span {
-    display: inline-block;
-    margin-inline-end: 6px;
-}
-
 .landing .new-year-invite {
     width: 360px;
     margin-bottom: 26px;
@@ -64,11 +60,6 @@ body:not(.landing) .new-year-invite span {
 
 .landing .new-year-invite span {
     text-transform: lowercase;
-}
-
-.landing .new-year-invite small {
-    display: block;
-    margin-top: 4px;
 }
 
 .landing .new-year-invite::before,
@@ -101,7 +92,7 @@ body:not(.landing) .new-year-invite span {
 /* Scale the vertical rhythm with the usable screen. Leave the five contact icons at full size. */
 @media (max-width: 768px) {
     .landing .container:has(.new-year-invite) {
-        --gap: clamp(4px, 3svh - 11px, 15px);
+        --gap: clamp(3px, 3svh - 12.5px, 15px);
         padding-top: var(--gap);
     }
 
@@ -116,7 +107,7 @@ body:not(.landing) .new-year-invite span {
 
     .landing .new-year-invite {
         width: 338px;
-        padding-block: clamp(7px, 2svh - 4px, 13px);
+        padding-block: clamp(5px, 2svh - 6px, 11px);
         margin-bottom: calc(1.6 * var(--gap));
         font-size: clamp(24px, 3.55svh, 30px);
     }
@@ -131,7 +122,7 @@ body:not(.landing) .new-year-invite span {
     }
 
     .new-year-invite + .nav-links a {
-        font-size: clamp(23px, 4.6svh, 36px);
+        font-size: clamp(22px, 4.5svh, 36px);
         line-height: 1.15;
     }
 }
@@ -195,7 +186,7 @@ body.landing:has(.new-year-dialog[open]) {
 }
 
 .dinner-panel ul {
-    margin: 21px 0 25px;
+    margin: 17px 0 16px;
     list-style: none;
     font-size: 19px;
     line-height: 1.28;
@@ -206,8 +197,15 @@ body.landing:has(.new-year-dialog[open]) {
     display: block;
     width: 27px;
     height: 1px;
-    margin: 13px auto;
+    margin: 10px auto;
     background: #b97975;
+}
+
+.dinner-panel .dinner-wine {
+    margin-bottom: 16px;
+    color: var(--color-accent);
+    font-size: 17px;
+    font-style: italic;
 }
 
 .dinner-panel .book-btn {
@@ -238,29 +236,33 @@ body.landing:has(.new-year-dialog[open]) {
 
 /* Keep the invitation behind the sheet and share spare height between dishes. */
 @media (max-width: 600px) and (min-height: 721px) {
-    .landing .dinner-panel {
-        min-height: max(65dvh, 100dvh - 300px);
+    [data-page="menu"] .new-year-dialog {
+        --dinner-top: 250px;
+    }
+
+    :is(.landing, [data-page="menu"]) .dinner-panel {
+        min-height: max(65dvh, 100dvh - var(--dinner-top, 300px));
         display: flex;
         flex-direction: column;
     }
 
-    .landing .dinner-panel ul {
+    :is(.landing, [data-page="menu"]) .dinner-panel ul {
         display: flex;
         flex-direction: column;
         flex: auto;
     }
 
-    .landing .dinner-panel li + li {
+    :is(.landing, [data-page="menu"]) .dinner-panel li + li {
         flex: auto;
         display: grid;
         grid-template-rows: 1fr auto;
     }
 
-    .landing .dinner-panel li + li::before {
+    :is(.landing, [data-page="menu"]) .dinner-panel li + li::before {
         align-self: center;
     }
 
-    .landing .dinner-panel .book-btn {
+    :is(.landing, [data-page="menu"]) .dinner-panel .book-btn {
         margin-inline: 0;
     }
 }
@@ -270,9 +272,14 @@ body.landing:has(.new-year-dialog[open]) {
         font-size: 15px;
     }
 
+    .dinner-panel .dinner-wine {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
     .dinner-panel ul {
         font-size: 17px;
-        margin: 16px 0 20px;
+        margin: 12px 0;
     }
 
     .dinner-panel li + li::before {
@@ -286,18 +293,26 @@ body.landing:has(.new-year-dialog[open]) {
 
 @media (max-height: 540px) {
     .dinner-panel {
+        padding-top: 28px;
         padding-bottom: max(12px, env(safe-area-inset-bottom));
     }
 
     .dinner-panel li + li::before {
-        margin: 5px auto;
+        margin: 4px auto;
     }
 
     .dinner-panel ul {
-        margin: 10px 0 14px;
+        margin: 8px 0 10px;
+        font-size: 16px;
+    }
+
+    .dinner-panel .dinner-wine {
+        font-size: 14px;
+        margin-bottom: 8px;
     }
 
     .dinner-panel .book-btn {
+        margin-bottom: 6px;
         padding-block: 11px;
     }
 }
