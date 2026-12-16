@@ -77,7 +77,7 @@ The project uses a standard, organized static file structure to separate content
     │   └── playfair-display/ // Playfair Display files + satoshi.woff2.
     └── img/
         ├── logos/        // Site logos (WebP with @1x and @2x variants).
-        ├── icons/        // SVG icons for social media, maps, phone, home, and language.
+        ├── icons/        // Phosphor Regular source sprite and license.
         ├── background/   // Background images.
         ├── previews/     // Responsive copies for the gallery and Winyl Sessions.
         └── food/         // Food photography for the gallery (WebP, organized by category).
@@ -145,6 +145,13 @@ library and work offline.
   Give each menu row a unique `data-item` value shared by all translations.
   The language picker uses it to keep the same item in view. Use `data-track`
   on links for optional Umami events.
+- Interface icons use [Phosphor Regular](https://github.com/phosphor-icons/core)
+  ([MIT](assets/img/icons/PHOSPHOR-LICENSE.txt)). The browser renders inline SVG
+  without fetching the sprite. Edit the paths in `assets/img/icons/chaduna-icons.svg`
+  and run the update command to sync HTML and JavaScript templates. For a new
+  instance, use `<path data-icon="house"/>` inside a decorative SVG with
+  `viewBox="0 0 256 256"`, `fill="currentColor"`, explicit dimensions and
+  `aria-hidden="true"`. Keep the accessible label on the link or button.
 - Run `python3 scripts/check_site.py --update` to check the site and refresh
   marked JSON-LD blocks, gallery translations and dish links' `data-photo` attributes. Prices come from
   menu headings and individual rows, photos from full-size links in `gallery.html`,

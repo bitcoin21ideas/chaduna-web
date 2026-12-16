@@ -54,7 +54,7 @@
         }
         document.querySelector('a[href^="tel:"]').setAttribute('aria-label', strings.controls.phone);
         document.querySelector('a[href^="https://www.google.com/maps"]').setAttribute('aria-label', strings.controls.map);
-        document.querySelector('.header-left .normal-icon').alt = strings.nav.home;
+        document.querySelector('.header-left a').setAttribute('aria-label', strings.nav.home);
         document.querySelector('.menu-logo').alt = 'Chaduna — ' + strings.nav.home;
         menu.textContent = viewMenu;
         document.querySelector('.menu-cta a[href="/reserve.html"]').textContent = strings.reserve;

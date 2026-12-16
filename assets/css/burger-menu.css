@@ -20,9 +20,7 @@
     height: 44px;
 }
 
-.header-left img {
-    width: 28px;
-    height: 28px;
+.header-left svg {
     transition: transform var(--transition-fast);
 }
 
@@ -33,31 +31,29 @@
     justify-content: flex-end;
 }
 
-/* Home icon swap (header-left only) */
 .header-left a {
-    position: relative;
-    color: inherit;
+    color: var(--color-black);
+    transition: color var(--transition-fast);
 }
 
-.header-left .hover-icon {
-    position: absolute;
-    inset: 0;
-    margin: auto;
-    opacity: 0;
-    transition: opacity var(--transition-fast), transform var(--transition-fast);
+.header-left a:is(:hover, :focus-visible) {
+    color: var(--color-accent);
 }
 
-.header-left a:hover .normal-icon {
-    opacity: 0;
-}
-
-.header-left a:hover .hover-icon {
-    opacity: 1;
+.header-left a:hover svg {
     transform: scale(1.1);
 }
 
-.header-left .normal-icon {
-    transition: opacity var(--transition-fast);
+body.hub-page .header-left a:is(:hover, :focus-visible) {
+    color: var(--color-hub-accent);
+}
+
+body.winyl-sessions-page .header-left a {
+    color: var(--color-white);
+}
+
+body.winyl-sessions-page .header-left a:is(:hover, :focus-visible) {
+    color: var(--winyl-accent);
 }
 
 /* ===== BURGER MENU SIDEBAR ===== */
@@ -238,17 +234,6 @@ body.hub-page .burger-nav-links a[aria-current] {
     color: var(--color-accent);
 }
 
-.burger-social-icons a svg {
-    display: block;
-    fill: currentColor;
-    transition: fill var(--transition-fast);
-}
-
-.burger-social-icons a svg use {
-    fill: currentColor;
-    transition: fill var(--transition-fast);
-}
-
 /* Sidebar footer — address near icons, "Powered by" pinned to very bottom */
 .burger-footer {
     display: flex;
@@ -314,9 +299,4 @@ body.hub-page .burger-sidebar .burger-nav-links a:hover {
 
 body.hub-page .burger-sidebar .burger-social-icons a:hover {
     color: var(--color-hub-accent);
-}
-
-body.hub-page .burger-sidebar .burger-social-icons a:hover svg,
-body.hub-page .burger-sidebar .burger-social-icons a:hover svg use {
-    fill: var(--color-hub-accent);
 }

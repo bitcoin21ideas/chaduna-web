@@ -421,10 +421,21 @@ def check_winyl(pages, today):
                    'booking link on an archived session')
 
 
+def inline_icons(source, icons):
+    """Keep path data in static markup and dialog templates in sync."""
+    def replace(match):
+        name = match[1]
+        if name not in icons:
+            raise ValueError(f'unknown icon: {name}')
+        return f'<path data-icon="{name}" d="{icons[name]}"/>'
+
+    return re.sub(r'<path data-icon="([^"]+)"(?: d="[^"]*")?\s*/>', replace, source)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--update', action='store_true',
-                        help='refresh JSON-LD, gallery labels and menu photo paths after all checks pass')
+                        help='refresh inline icons, JSON-LD, gallery labels and menu photo paths after all checks pass')
     args = parser.parse_args()
     paths = [p for p in ROOT.glob('*.html') if not p.name.startswith('yandex_')]
     paths.extend((ROOT / 'menus').glob('*.html'))
@@ -495,15 +506,29 @@ def main():
     check_gallery(gallery, [p for p in pages.values() if p.path.parent == ROOT / 'menus'])
     photos = {key: url for url, _, key in gallery.photos}
     changes = {}
+    sprite = ElementTree.parse(ROOT / 'assets/img/icons/chaduna-icons.svg')
+    icons = {symbol.attrib['id']: symbol.find('{*}path').attrib['d']
+             for symbol in sprite.findall('{*}symbol')}
     for page in pages.values():
         try:
-            updated = render(page, pages, photos)
+            updated = inline_icons(render(page, pages, photos), icons)
         except (KeyError, IndexError, ValueError) as exc:
-            page.check(False, f'cannot generate structured data: {exc}')
+            page.check(False, f'cannot generate page data: {exc}')
             continue
         if page.source != updated:
             page.check(args.update, 'stale page data, run python3 scripts/check_site.py --update')
             changes[page.path] = updated
+    for path in (ROOT / 'assets/js').glob('*.js'):
+        source = path.read_text(encoding='utf-8')
+        try:
+            updated = inline_icons(source, icons)
+        except ValueError as exc:
+            errors.append(f'{path.name}: {exc}')
+            continue
+        if updated != source:
+            if not args.update:
+                errors.append(f'{path.name}: stale icons, run python3 scripts/check_site.py --update')
+            changes[path] = updated
     check_winyl(pages, datetime.now(ZoneInfo('Asia/Tbilisi')).date())
     summaries = {name: (ROOT / name).read_text(encoding='utf-8') for name in ('llms.txt', 'llms-full.txt')}
     check_business(pages, summaries)
@@ -531,7 +556,7 @@ def main():
     if args.update:
         for path, source in changes.items():
             path.write_text(source, encoding='utf-8')
-        print(f'Updated {len(changes)} HTML files.')
+        print(f'Updated {len(changes)} files.')
     print(f'OK: {len(pages)} HTML pages, {len(sitemap)} sitemap URLs, links, prices, reviews and inline JSON-LD.')
 
 

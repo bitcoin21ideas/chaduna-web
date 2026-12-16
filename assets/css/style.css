@@ -263,7 +263,7 @@ body.landing .nav-links a[href="hub.html"]:hover {
     display: flex;
     justify-content: center;
     align-items: center;
-    /* Allow five 40px icons and space for the enlarged phone icon. */
+    /* Keep five 40px icons on one line. */
     gap: clamp(10px, calc((100% - 210px) / 4), 30px);
 }
 
@@ -272,7 +272,7 @@ body.landing .nav-links a[href="hub.html"]:hover {
     margin: 0;
 }
 
-/* Sprite icons: default black; :hover / :focus-visible use --color-accent */
+/* Inline icons: default black; :hover / :focus-visible use --color-accent */
 a.icon-link:any-link,
 a.icon-link:visited {
     color: var(--color-black);
@@ -317,19 +317,6 @@ a.icon-link:focus-visible .icon-svg,
 .icon-svg--lg {
     width: 40px;
     height: 40px;
-}
-
-a.icon-link svg,
-.lang-dropbtn svg {
-    fill: currentColor;
-    transition: fill var(--transition-fast), transform var(--transition-fast);
-}
-
-/* External sprite: some engines need fill on <use> for correct paint */
-a.icon-link svg use,
-.lang-dropbtn svg use {
-    fill: currentColor;
-    transition: fill var(--transition-fast);
 }
 
 .icons-container a.icon-link {
@@ -984,14 +971,6 @@ html:has(.lightbox[open]) {
     outline: 2px solid currentColor;
 }
 
-.lightbox svg {
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.7;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-}
-
 .lightbox-stage {
     display: flex;
     min-width: 0;
@@ -1033,6 +1012,7 @@ html:has(.lightbox[open]) {
     cursor: zoom-out;
 }
 
+.lightbox:not(:has(.zoomed)) .zoom-minus,
 .lightbox:has(.zoomed) .zoom-plus {
     display: none;
 }
@@ -1266,15 +1246,9 @@ body[data-page="wine-tasting"] .menu-container > h1:first-of-type {
     flex: 0 0 auto;
 }
 
-.wine-tasting-page .faq-toggle::before {
-    content: "+";
-    font-size: 16px;
-    line-height: 1;
-    transform: translateY(-1px);
-}
-
-.wine-tasting-page .faq-item[open] .faq-toggle::before {
-    content: "–";
+.faq-item:not([open]) .faq-toggle svg:last-child,
+.faq-item[open] .faq-toggle svg:first-child {
+    display: none;
 }
 
 .wine-tasting-page .faq-question {

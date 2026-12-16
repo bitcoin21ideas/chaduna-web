@@ -33,6 +33,22 @@ async function openPage(t, options = {}) {
     return page;
 }
 
+test('navigation and contacts render without icon requests', async t => {
+    const page = await openPage(t, { reducedMotion: 'reduce' });
+    const requests = [];
+    page.on('request', request => {
+        if (request.url().includes('/assets/img/icons/')) requests.push(request.url());
+    });
+    for (const url of ['/index_ru.html', '/menus/menu_en.html', '/winyl-sessions/']) {
+        await page.goto(url);
+        await page.locator('.burger-btn').click();
+        const icons = page.locator('.burger-social-icons svg');
+        assert.equal(await icons.count(), 5);
+        assert.ok(await icons.evaluateAll(nodes => nodes.every(svg => svg.getBBox().width > 0)), url);
+    }
+    assert.deepEqual(requests, []);
+});
+
 test('both landing pages keep the header stable and the sidebar usable while styles load', async t => {
     const page = await openPage(t);
     const geometry = () => page.evaluate(() => [
@@ -47,7 +63,7 @@ test('both landing pages keep the header stable and the sidebar usable while sty
             await route.fallback();
         }, { times: 1 });
         await page.goto(url, { waitUntil: 'domcontentloaded' });
-        await page.locator('.header-left img').first().evaluate(icon => icon.decode());
+        assert.ok(await page.locator('.header-left svg').evaluate(icon => icon.getBBox().width > 0));
         const initial = await geometry();
         try {
             await page.locator('.burger-btn').click();

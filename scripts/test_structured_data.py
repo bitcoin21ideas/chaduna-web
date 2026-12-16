@@ -2,8 +2,20 @@
 
 import unittest
 
-from check_site import Page, ROOT
+from check_site import Page, ROOT, inline_icons
 from structured_data import BASE, gallery_captions, hub, menu_data, render
+
+
+class InlineIconTests(unittest.TestCase):
+    def test_refresh_only_named_paths(self):
+        source = '<svg><path data-icon="house" d="M1 1"/><path d="M1 1"/></svg>'
+        updated = inline_icons(source, {'house': 'M2 2'})
+        self.assertEqual(updated, '<svg><path data-icon="house" d="M2 2"/><path d="M1 1"/></svg>')
+        self.assertEqual(inline_icons(updated, {'house': 'M2 2'}), updated)
+
+    def test_missing_icon_stops_generation(self):
+        with self.assertRaisesRegex(ValueError, 'unknown icon: missing'):
+            inline_icons('<path data-icon="missing"/>', {})
 
 
 class MenuTests(unittest.TestCase):

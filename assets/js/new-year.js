@@ -83,9 +83,7 @@
     const amount = `<bdi dir="ltr">${price}</bdi>`;
     const rate = lang === 'tr' || lang === 'zh' ? `${copy.unit} ${amount}` : `${amount} ${copy.unit}`;
     const menu = document.body.dataset.page === 'menu';
-    const arrow = `<svg width="19" height="11" viewBox="0 0 19 11" aria-hidden="true">
-        <path d="M0 5.5H18m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/>
-    </svg>`;
+    const arrow = `<svg width="19" height="19" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path data-icon="arrow-right" d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg>`;
     const details = home || menu
         ? `${copy.count} · ${amount}`
         : `${rate} ${arrow}`;
@@ -106,9 +104,7 @@
         <div class="dinner-panel">
             <h2 id="dinner-title" tabindex="-1" autofocus>${copy.title}</h2>
             <button type="button" aria-label="${copy.close}">
-                <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5 5 19 19M5 19 19 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                </svg>
+                <svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path data-icon="x" d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>
             </button>
             <p><time datetime="2026-12-31">${date}</time> · ${rate}</p>
             <p>${copy.schedule}</p>
