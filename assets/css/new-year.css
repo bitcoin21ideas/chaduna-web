@@ -1,0 +1,313 @@
+/* Invitation above the home links, menu tabs or reservation form. */
+.new-year-invite {
+    position: relative;
+    display: block;
+    max-width: 100%;
+    margin: 0 auto 16px;
+    padding: 9px 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-accent);
+    font: 20px/1.25 var(--font-secondary);
+    text-align: center;
+    text-wrap: balance;
+    cursor: pointer;
+    -webkit-tap-highlight-color: rgba(137, 57, 62, 0.12);
+    scroll-margin-top: 56px;
+}
+
+.new-year-invite small {
+    display: inline-block;
+    font-size: 17px;
+}
+
+.new-year-invite svg {
+    margin-inline-start: 4px;
+}
+
+@media (hover: hover) {
+    .new-year-invite:hover span {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+    }
+}
+
+[dir="rtl"] .new-year-invite svg {
+    transform: scaleX(-1);
+}
+
+.new-year-invite:focus-visible,
+.new-year-dialog :is(button, a):focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+#booking-form {
+    scroll-margin-top: 64px;
+}
+
+body[data-page="reserve"] .new-year-invite {
+    margin-top: 16px;
+}
+
+body:not(.landing) .new-year-invite span {
+    display: inline-block;
+    margin-inline-end: 6px;
+}
+
+.landing .new-year-invite {
+    width: 360px;
+    margin-bottom: 26px;
+    padding: 13px 4px;
+    font-size: 32px;
+}
+
+.landing .new-year-invite span {
+    text-transform: lowercase;
+}
+
+.landing .new-year-invite small {
+    display: block;
+    margin-top: 4px;
+}
+
+.landing .new-year-invite::before,
+.landing .new-year-invite::after {
+    content: "";
+    position: absolute;
+    width: 29px;
+    height: 25px;
+    border: 1px solid currentColor;
+}
+
+.landing .new-year-invite::before {
+    top: 0;
+    left: 0;
+    border-right: 0;
+    border-bottom: 0;
+}
+
+.landing .new-year-invite::after {
+    right: 0;
+    bottom: 0;
+    border-left: 0;
+    border-top: 0;
+}
+
+.landing .description:has(+ .new-year-invite) {
+    margin-bottom: 24px;
+}
+
+/* Scale the vertical rhythm with the usable screen. Leave the five contact icons at full size. */
+@media (max-width: 768px) {
+    .landing .container:has(.new-year-invite) {
+        --gap: clamp(4px, 3svh - 11px, 15px);
+        padding-top: var(--gap);
+    }
+
+    .landing .container:has(.new-year-invite) .logo {
+        width: clamp(56px, 25svh - 65px, 150px);
+        margin: calc(var(--gap) / 2) 0 8px;
+    }
+
+    .landing .description:has(+ .new-year-invite) {
+        margin-bottom: calc(1.4 * var(--gap));
+    }
+
+    .landing .new-year-invite {
+        width: 338px;
+        padding-block: clamp(7px, 2svh - 4px, 13px);
+        margin-bottom: calc(1.6 * var(--gap));
+        font-size: clamp(24px, 3.55svh, 30px);
+    }
+
+    .landing .new-year-invite small {
+        font-size: clamp(14px, 4.25vw, 16px);
+    }
+
+    .new-year-invite + .nav-links {
+        gap: var(--gap);
+        margin-bottom: calc(2.2 * var(--gap));
+    }
+
+    .new-year-invite + .nav-links a {
+        font-size: clamp(23px, 4.6svh, 36px);
+        line-height: 1.15;
+    }
+}
+
+/* Center the dialog on desktop and bring it up from the bottom on phones. */
+html:has(.new-year-dialog[open]),
+body.landing:has(.new-year-dialog[open]) {
+    overflow: hidden;
+}
+
+.new-year-dialog {
+    margin: auto;
+    border: 0;
+    padding: 0;
+    width: 480px;
+    border-radius: 0;
+    max-width: 100%;
+    max-height: 96dvh;
+    overscroll-behavior: contain;
+    text-align: center;
+    background: var(--color-white);
+    color: var(--color-black);
+    font: 18px/1.35 var(--font-secondary);
+}
+
+.new-year-dialog::backdrop {
+    background: rgba(30, 19, 17, 0.44);
+}
+
+.dinner-panel {
+    padding: 34px 22px max(26px, env(safe-area-inset-bottom));
+    text-wrap: balance;
+}
+
+.dinner-panel button {
+    position: absolute;
+    inset: 4px 4px auto auto;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: none;
+    color: #49312d;
+    cursor: pointer;
+}
+
+.dinner-panel button:focus-visible {
+    outline-offset: -6px;
+}
+
+.dinner-panel h2 {
+    margin: 0 20px 8px;
+    outline: none;
+    color: var(--color-accent);
+    font: normal 32px/1.2 var(--font-secondary);
+}
+
+.dinner-panel p {
+    color: #633f3d;
+}
+
+.dinner-panel ul {
+    margin: 21px 0 25px;
+    list-style: none;
+    font-size: 19px;
+    line-height: 1.28;
+}
+
+.dinner-panel li + li::before {
+    content: "";
+    display: block;
+    width: 27px;
+    height: 1px;
+    margin: 13px auto;
+    background: #b97975;
+}
+
+.dinner-panel .book-btn {
+    display: block;
+    padding: 14px 4px;
+    margin: 0 auto 12px;
+    line-height: 1.2;
+}
+
+.dinner-panel .dinner-hint {
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .new-year-dialog {
+        width: 100%;
+        margin-bottom: 0;
+    }
+
+    .dinner-panel {
+        padding-inline: 18px;
+    }
+
+    .dinner-panel h2 {
+        font-size: clamp(24px, 7.5vw, 32px);
+    }
+}
+
+/* Keep the invitation behind the sheet and share spare height between dishes. */
+@media (max-width: 600px) and (min-height: 721px) {
+    .landing .dinner-panel {
+        min-height: max(65dvh, 100dvh - 300px);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .landing .dinner-panel ul {
+        display: flex;
+        flex-direction: column;
+        flex: auto;
+    }
+
+    .landing .dinner-panel li + li {
+        flex: auto;
+        display: grid;
+        grid-template-rows: 1fr auto;
+    }
+
+    .landing .dinner-panel li + li::before {
+        align-self: center;
+    }
+
+    .landing .dinner-panel .book-btn {
+        margin-inline: 0;
+    }
+}
+
+@media (max-height: 720px), (max-width: 360px) {
+    .dinner-panel, .dinner-panel .dinner-hint {
+        font-size: 15px;
+    }
+
+    .dinner-panel ul {
+        font-size: 17px;
+        margin: 16px 0 20px;
+    }
+
+    .dinner-panel li + li::before {
+        margin: 9px auto;
+    }
+
+    .dinner-panel .book-btn {
+        font-size: 18px;
+    }
+}
+
+@media (max-height: 540px) {
+    .dinner-panel {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+    }
+
+    .dinner-panel li + li::before {
+        margin: 5px auto;
+    }
+
+    .dinner-panel ul {
+        margin: 10px 0 14px;
+    }
+
+    .dinner-panel .book-btn {
+        padding-block: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 600px) {
+    .new-year-dialog[open] {
+        animation: dinner-enter 0.25s ease-out;
+    }
+
+    @keyframes dinner-enter {
+        from { transform: translateY(100%); }
+    }
+}
