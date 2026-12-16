@@ -2,6 +2,9 @@
 .DS_Store
 Thumbs.db
 
+# Local credentials
+/.env
+
 # Editor/IDE Files
 # Use with caution, but often prevents large amounts of churn
 .vscode/
