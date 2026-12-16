@@ -9,6 +9,7 @@ Thumbs.db
 # Temporary and log files
 *.log
 *.tmp
+__pycache__/
 *~
 
 # cursor files

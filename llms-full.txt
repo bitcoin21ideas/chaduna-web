@@ -29,8 +29,8 @@ This document is the canonical English-language reference for Chaduna. It is int
 Chaduna is a cozy, pet-friendly, laptop-friendly cafe and wine bar in downtown Tbilisi. It occupies the old city near Liberty Square and is a popular spot for tourists, locals, digital nomads, wine enthusiasts, and food lovers. Breakfast is served all day. Dine-in and takeout are both available.
 
 ### Signature Food
-- Syrniki — cottage cheese pancakes; the cafe's most famous dish
-- Bruschettas — multiple varieties (pesto, bacon, champignon, and others)
+- Syrniki — pancakes made with tvorog (fresh curd), the cafe's most famous dish
+- Bruschettas on baguette with toppings including pesto, bacon and apple, or mushrooms
 - Chizhi bizhi – Georgian egg dish similar to shakshuka, but a distinct local specialty
 - Quesadilla - chicken or vegetarian
 - Frittata
@@ -71,8 +71,9 @@ A curated guided wine tasting that immerses guests in the history and culture of
 ### Details
 - Price: 70 GEL per person
 - Duration: 1.5–2 hours
+- Languages: English, Russian, Georgian
 - Location: At Chaduna, 18 Galaktion Tabidze Street, Tbilisi
-- Advance booking required (min 2 guests)
+- Minimum 2 guests. Advance booking is required, preferably at least 24 hours ahead.
 - Book: https://chaduna.com/reserve.html (select "wine tasting"), WhatsApp, phone, Telegram, or Instagram DM
 
 ### What Is Included
@@ -99,8 +100,17 @@ A: Yes. You can book via the online form at chaduna.com/reserve.html (select "wi
 Q: Is the wine tasting available in different languages?
 A: Yes, our staff can host the tasting in English, Russian, or Georgian. Please mention your preferred language when booking.
 
+Q: Can I order food during the tasting?
+A: Yes, you can order food separately from our menu during the tasting.
+
+Q: Can I book a private tasting?
+A: Private tastings are available on request, depending on availability and group size.
+
+Q: Can I cancel?
+A: Yes, cancellation is free. Please let us know if your plans change.
+
 Q: What will I learn about Georgian wine?
-A: You will learn about the 8,000-year history of Georgian winemaking, traditional Qvevri clay vessel technology, Georgia's unique grape varieties, and the different wine regions of Georgia.
+A: You will learn how to taste wine and explore the 8,000-year history of Georgian winemaking, traditional Qvevri clay vessel technology, Georgia's unique grape varieties, and the different wine regions of Georgia.
 
 ---
 
@@ -113,6 +123,7 @@ Chaduna Hub is a flexible coworking space located in the same building as the Ch
 - Daily (Monday–Sunday): 10:00–20:00
 
 ### Pricing
+- Half-day pass: 15 GEL
 - Day pass: 30 GEL
 - Weekly pass: 100 GEL
 - Monthly membership: 300 GEL
@@ -122,18 +133,18 @@ Chaduna Hub is a flexible coworking space located in the same building as the Ch
 - High-speed Wi-Fi
 - Comfortable, flexible workstations
 - Cafe access (coffee, food, drinks from Chaduna)
-- 20% discount at Chaduna cafe for Hub members
-- 2 complimentary drinks daily for Hub members
+- All passes include a 20% discount at Chaduna cafe.
+- Complimentary non-alcoholic drinks: 1 per half-day pass, 2 per full-day pass, 2 each day you visit on a weekly or monthly pass.
 - Modern facilities
 - Located near Liberty Square metro station
 
 ### Hub FAQ
 
 Q: What is Chaduna Hub?
-A: Chaduna Hub is a flexible coworking space in Tbilisi near Liberty Square in the old city. It offers day passes, weekly passes, and monthly memberships. The space includes cafe amenities, high-speed Wi-Fi, and modern facilities.
+A: Chaduna Hub is a flexible coworking space in Tbilisi near Liberty Square in the old city. It offers half-day, full-day, weekly and monthly passes. The space includes cafe amenities, high-speed Wi-Fi, and modern facilities.
 
 Q: What are the prices?
-A: Day pass: 30 GEL. Weekly pass: 100 GEL. Monthly membership: 300 GEL. All prices include access to workspace, Wi-Fi, and cafe amenities.
+A: Half-day pass: 15 GEL. Day pass: 30 GEL. Weekly pass: 100 GEL. Monthly membership: 300 GEL. All prices include access to workspace, Wi-Fi, and cafe amenities.
 
 Q: Where is Chaduna Hub located?
 A: 18 Galaktion Tabidze Street, near Liberty Square, in downtown Tbilisi, old city. Close to Liberty Square metro station. It is in the same building as Chaduna cafe.
@@ -156,10 +167,10 @@ A: Yes, high-speed Wi-Fi is included in all passes.
 ## Cafe FAQ
 
 Q: What is Chaduna famous for?
-A: Chaduna is a cozy cafe and wine bar in Tbilisi, famous for syrniki (cottage cheese pancakes), bruschetta, chizhi bizhi – Georgian egg dish similar to shakshuka, all-day breakfast, and a wide selection of Georgian and international wines. Located near Liberty Square in downtown Tbilisi, old city.
+A: Chaduna is a cozy cafe and wine bar in Tbilisi, famous for syrniki (pancakes made with tvorog, a fresh curd), bruschetta, chizhi bizhi – Georgian egg dish similar to shakshuka, all-day breakfast, and a wide selection of Georgian and international wines. Located near Liberty Square in downtown Tbilisi, old city.
 
 Q: Do you serve Georgian wine?
-A: Yes. We offer a wide selection of Georgian and international wines including white, red, and amber wines by the glass. We also serve Chacha, a traditional Georgian spirit.
+A: Yes. We offer 60+ Georgian and international wines by the bottle. We serve white, amber and red house wines by the glass. We also serve Chacha, a traditional Georgian spirit.
 
 Q: Where is Chaduna located?
 A: 18 Galaktion Tabidze Street, near Liberty Square, in downtown Tbilisi, old city. Close to Liberty Square metro station.
@@ -180,13 +191,13 @@ Q: How can I book a table or a wine tasting?
 A: You can reserve via the online form at chaduna.com/reserve.html, on WhatsApp or by phone at +995 557 629 229, on Telegram at @chaduna_wine, or via Instagram DM at @cafechaduna. Wine tastings require advance booking.
 
 Q: Do you offer wine by the bottle?
-A: Yes. In addition to wines by the glass, we offer 60+ wines by the bottle — Georgian and from around the world.
+A: Yes. We offer 60+ wines by the bottle from Georgia and around the world, plus house wines by the glass.
 
 Q: Do I need a reservation for the cafe?
 A: No reservation is required for the cafe; walk-ins are welcome. Reservations are accepted for groups and recommended at peak times, especially during breakfast. Wine tastings always require advance booking.
 
 Q: Is there parking nearby?
-A: Street parking is available in the area. The cafe is also easily reachable on foot from Liberty Square metro station.
+A: Chaduna does not provide parking. Paid parking is available nearby. The cafe is also easily reachable on foot from Liberty Square metro station.
 
 Q: What payment methods do you accept?
 A: Cash and card are accepted. Currency is GEL (Georgian Lari).
@@ -200,28 +211,29 @@ A: Cash and card are accepted. Currency is GEL (Georgian Lari).
 - **Chizhi Bizhi**: Eggs, Tomatoes, Onions, Cheese, Spices & Herbs.
 - **Frittata**: Eggs, Mushrooms, Bell Peppers, Garlic, Cheese, Cream.
 - **Scrambled Eggs**: Eggs, Cheese, Cherry Tomatoes, Spices & Herbs.
-- **Syrniki**: Cottage cheese pancakes served with seasonal fruits.
+- **Syrniki**: Pancakes made with tvorog (fresh curd), served with seasonal fruit.
 - **Quesadilla**: 
-    - Chicken: Chicken, Bell Pepper Mix, Tomato & Mozarella.
-    - Veggie: Carrot, Bell Pepper Mix, Tomato, Onion & Mozarella.
+    - Chicken: Chicken, Bell Pepper Mix, Tomato & Mozzarella.
+    - Veggie: Carrot, Bell Pepper Mix, Tomato, Onion & Mozzarella.
 
-*(Additional options: Add Bacon +3 GEL, Add Bread +3 GEL)*
+*(Optional extras: Add Bacon +3 GEL, Add Bread +3 GEL. Breakfast dishes do not include bacon by default.)*
 
 ### Bruschetta (15 GEL)
-- **Carrot Bruschetta**: Carrot, Garlic, Cream, Pumpkin Seed.
-- **Pesto Bruschetta**: Cherry Tomato, Pesto, Sesame Seed.
-- **Champignon Bruschetta**: Champignon, Garlic, Cream, Sunflower Seed.
-- **Spinach Bruschetta**: Spinach, Garlic, Blue Cheese, Almond Flake.
-- **Bacon and Apple Bruschetta**: Bacon, Apple, Honey, Lemon Juice, Cream Cheese, Sesame Seed.
+- **Carrot Bruschetta**: Carrot, Garlic, Cream, Pumpkin Seeds.
+- **Pesto Bruschetta**: Cherry Tomato, Pesto, Sesame Seeds.
+- **Champignon Bruschetta**: Champignon, Garlic, Cream, Sunflower Seeds.
+- **Spinach Bruschetta**: Spinach, Garlic, Blue Cheese, Flaked Almonds.
+- **Bacon and Apple Bruschetta**: Bacon, Apple, Honey, Lemon Juice, Cream Cheese, Sesame Seeds.
 
 ### Chaduna Special (30 GEL)
 - **Tomato Salad**: Fresh Mixed Tomatoes, Seasonal Fruits, Berries, Cheese, Special Dressing.
 - **Potato with Bacon**: Potato, Bacon, Cherry Tomatoes, Onion, Cream, Cheese.
-- **Veggie Casserole**: Potato, Carrot, Bell Pepper, Zuccini, Cherry Tomatoes, Cream, Cheese.
+- **Veggie Casserole**: Potato, Carrot, Bell Pepper, Zucchini, Cherry Tomatoes, Cream, Cheese.
 
-### Dessert (12 GEL)
+### Dessert (15 GEL)
 - Banana Bread
 - Cake
+- Cannelloni
 
 ### Hot Drinks
 - Espresso / Double: 6 / 8 GEL
@@ -235,8 +247,8 @@ A: Cash and card are accepted. Currency is GEL (Georgian Lari).
 - Add Mint, Honey: +2 GEL
 
 ### Cold Drinks
-- Ice Tea: 9 GEL
-- Ice Latte: 9 GEL
+- Iced Tea: 9 GEL
+- Iced Latte: 9 GEL
 - Homemade Lemonade: 9 GEL
 - Borjomi: 3 GEL
 - Bakuriani: 2 GEL
@@ -250,7 +262,7 @@ A: Cash and card are accepted. Currency is GEL (Georgian Lari).
 
 ---
 
-## All Pages
+## Key Pages
 
 - Home: https://chaduna.com
 - Menu (EN): https://chaduna.com/menus/menu_en.html
@@ -259,6 +271,8 @@ A: Cash and card are accepted. Currency is GEL (Georgian Lari).
 - Wine Tasting (RU): https://chaduna.com/wine-tasting_ru.html
 - Hub Coworking: https://chaduna.com/hub.html
 - Food Gallery: https://chaduna.com/gallery.html
+- Winyl Sessions (vinyl listening nights at Chaduna): https://chaduna.com/winyl-sessions/
+- The Past sessions archive lists previous programs. For new dates, follow the Winyl Circle on Telegram: https://t.me/winyl_sessions
 - Sitemap: https://chaduna.com/sitemap.xml
 
 ---
@@ -269,19 +283,25 @@ A: Cash and card are accepted. Currency is GEL (Georgian Lari).
 - Telegram: @chaduna_wine | https://t.me/chaduna_wine
 - Instagram (cafe): @cafechaduna | https://www.instagram.com/cafechaduna
 - Instagram (hub): @chaduna.hub | https://www.instagram.com/chaduna.hub
-- Google Maps (cafe): https://maps.app.goo.gl/KVxcbbUx8NuiaHnXA
 - Google Maps (hub): https://maps.app.goo.gl/AWD9njmZdmJtQeVGA
-- Yandex Maps: https://yandex.com/maps/org/chaduna/20144441734/
+
+## Guest Reviews
+Chaduna cafe and wine bar ratings as of 2026-12-16
+- Google Maps — 4.7/5 from 1,546 reviews. https://maps.app.goo.gl/KVxcbbUx8NuiaHnXA
+- Yandex Maps — 5.0/5 from 310 reviews. https://yandex.com/maps/org/chaduna/20144441734/
 
 ---
 
 ## Structured Data
 
-Static JSON-LD is embedded in the `<head>` of all pages using schema.org types:
+The site uses JSON-LD for the following schema.org types.
 - `Restaurant` with `@id` https://chaduna.com#business (cafe pages)
 - `LocalBusiness` with `@id` https://chaduna.com/hub#business (hub page)
-- `FAQPage` injected dynamically per page via /assets/js/structured-data.js
-- `BreadcrumbList` injected dynamically per page
+- `Menu` with prices in GEL on localized menu pages
+- `Product` with the per-person price and booking link on the wine tasting pages
+- `FAQPage` from visible questions and answers on the breakfast, wine tasting and laptop-friendly cafe pages
+- `BreadcrumbList` on menu, gallery and reservation pages
+- `CollectionPage` for Winyl Sessions with individual `WebPage` entries for past sessions
 
 ---
 
@@ -291,6 +311,6 @@ Static JSON-LD is embedded in the `<head>` of all pages using schema.org types:
 - VAT is included in prices.
 - Georgian wine uses both European and traditional Qvevri (clay amphora) methods. Amber/orange wine is common and is a Georgian specialty.
 - "Chizhi bizhi" is a traditional Georgian egg and tomatoes scramble, a local specialty.
-- Chaduna and Chaduna Hub are in the same building. Hub guests receive 20% off cafe orders and get 2 complimentary drinks daily.
+- Chaduna and Chaduna Hub are in the same building. All Hub passes include 20% off cafe orders. The number of complimentary non-alcoholic drinks depends on the pass.
 - The wine tasting is guided and educational, not just a drink-and-go experience.
 - Well-behaved dogs are welcome both in Chaduna cafe and Hub coworking space.

@@ -8,6 +8,9 @@
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <title>Chaduna - Cafe and Wine Bar in Tbilisi</title>
     <link rel="canonical" href="https://chaduna.com/" />
+    <link rel="alternate" hreflang="en" href="https://chaduna.com/" />
+    <link rel="alternate" hreflang="ru" href="https://chaduna.com/index_ru.html" />
+    <link rel="alternate" hreflang="x-default" href="https://chaduna.com/" />
     
     <!-- Inline critical CSS for above-the-fold content -->
     <style>
@@ -27,7 +30,7 @@
             color: var(--color-black);
             text-align: center;
         }
-        .container { padding: 80px 20px 40px; }
+        .container { padding: 40px 20px; }
         h1 { margin: 0; line-height: 0; }
         .logo {
             width: 200px;
@@ -42,6 +45,8 @@
             line-height: 1.4;
             letter-spacing: 0.5px;
         }
+        .address-text { margin-top: 10px; font-size: 20px; }
+        .address-text address { font-style: normal; }
         .nav-links {
             display: flex;
             flex-direction: column;
@@ -61,7 +66,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 30px;
+            gap: clamp(10px, calc((100% - 210px) / 4), 30px);
         }
         .icons-container .icon-svg--lg {
             width: 40px;
@@ -95,14 +100,14 @@
             .container { padding: 20px 15px; }
             .logo { width: 150px; }
             .nav-links a { font-size: 36px; }
-            .description { font-size: 16px; }
+            .description, .address-text { font-size: 16px; }
         }
     </style>
     
     <!-- Defer non-critical CSS -->
-    <link rel="stylesheet" href="/assets/css/style.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/style.css?v=20261216" media="print" onload="this.media='all'">
     <noscript>
-        <link rel="stylesheet" href="/assets/css/style.css">
+        <link rel="stylesheet" href="/assets/css/style.css?v=20261216">
     </noscript>
     
     <meta name="description" content="Chaduna - Cozy cafe and wine bar in old city of Tbilisi. Famous for 60+ kinds of wine and all-day breakfast. Dine in or take out.">
@@ -115,74 +120,22 @@
     <meta name="twitter:title" content="Chaduna - Cafe and Wine Bar">
     <meta name="twitter:description" content="Cozy cafe and wine bar in old city of Tbilisi serving the best syrniki in town, bruschetta, all-day breakfast and 60 + wines">
     <meta name="twitter:image" content="https://chaduna.com/assets/img/chaduna-og.webp">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "@id": "https://chaduna.com#business",
-  "name": "Chaduna",
-  "url": "https://chaduna.com",
-  "telephone": "+995557629229",
-  "priceRange": "₾₾",
-  "servesCuisine": ["International", "Breakfast", "Coffee", "Wine"],
-  "hasMap": "https://maps.app.goo.gl/KVxcbbUx8NuiaHnXA",
-  "sameAs": [
-    "https://www.instagram.com/cafechaduna",
-    "https://www.google.com/maps/place/Chaduna/@41.6906646,44.8008924,17z/data=!4m6!3m5!1s0x40440daa8cec339d:0x9d8e3e318703149c!8m2!3d41.6904705!4d44.8013647!16s%2Fg%2F11j3kfxyql",
-    "https://t.me/chaduna_wine",
-    "https://wa.me/995557629229",
-    "https://yandex.com/maps/org/chaduna/20144441734/"
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "18 Galaktion Tabidze Street",
-    "addressLocality": "Tbilisi",
-    "addressRegion": "Tbilisi",
-    "postalCode": "0108",
-    "addressCountry": "GE"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 41.6904705,
-    "longitude": 44.8013647
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": "09:00",
-      "closes": "15:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "09:00",
-      "closes": "23:00"
-    }
-  ]
-}
-    </script>
-    <link rel="stylesheet" href="/assets/css/burger-menu.css">
-    <script defer src="/assets/js/structured-data.js"></script>
+    <link rel="stylesheet" href="/assets/css/burger-menu.css?v=20261216">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="1686d847-3a61-4404-ad8a-10b20e6cc87a"></script>
-    </head>
+        <script type="application/ld+json" data-generated>{"@context":"https://schema.org","@type":"Restaurant","@id":"https://chaduna.com#business","name":"Chaduna","url":"https://chaduna.com/","description":"Chaduna - Cozy cafe and wine bar in old city of Tbilisi. Famous for 60+ kinds of wine and all-day breakfast. Dine in or take out.","telephone":"+995557629229","address":{"@type":"PostalAddress","streetAddress":"18 Galaktion Tabidze Street","addressLocality":"Tbilisi","addressRegion":"Tbilisi","postalCode":"0108","addressCountry":"GE"},"geo":{"@type":"GeoCoordinates","latitude":41.6904705,"longitude":44.8013647},"priceRange":"₾₾","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"09:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"23:00"}],"alternateName":["Cafe Chaduna","Chaduna Wine Bar","Chaduna Cafe & Wine Bar"],"acceptsReservations":true,"paymentAccepted":["Cash","Credit Card"],"currenciesAccepted":"GEL","servesCuisine":["International","Breakfast","Coffee","Wine"],"hasMap":"https://maps.app.goo.gl/KVxcbbUx8NuiaHnXA","sameAs":["https://www.instagram.com/cafechaduna","https://www.google.com/maps/place/Chaduna/@41.6906646,44.8008924,17z/data=!4m6!3m5!1s0x40440daa8cec339d:0x9d8e3e318703149c!8m2!3d41.6904705!4d44.8013647!16s%2Fg%2F11j3kfxyql","https://t.me/chaduna_wine","https://wa.me/995557629229","https://yandex.com/maps/org/chaduna/20144441734/"],"image":["https://chaduna.com/assets/img/chaduna-og.webp","https://chaduna.com/assets/img/food/all-dishes.webp","https://chaduna.com/assets/img/food/selection.webp","https://chaduna.com/assets/img/food/bruschettas.webp","https://chaduna.com/assets/img/food/breakfast/chizhi-bizhi.webp","https://chaduna.com/assets/img/food/breakfast/frittata.webp","https://chaduna.com/assets/img/food/breakfast/scrambled-eggs.webp","https://chaduna.com/assets/img/food/breakfast/syrniki.webp","https://chaduna.com/assets/img/food/breakfast/chicken-quesadilla.webp","https://chaduna.com/assets/img/food/breakfast/veggie-quesadilla.webp","https://chaduna.com/assets/img/food/bruschetta/carrot-br.webp","https://chaduna.com/assets/img/food/bruschetta/pesto-br.webp","https://chaduna.com/assets/img/food/bruschetta/champignon-br.webp","https://chaduna.com/assets/img/food/bruschetta/spinach-br.webp","https://chaduna.com/assets/img/food/bruschetta/bacon-br.webp","https://chaduna.com/assets/img/food/special/tomato-salad.webp","https://chaduna.com/assets/img/food/special/potato.webp","https://chaduna.com/assets/img/food/special/veggie-casserole.webp","https://chaduna.com/assets/img/food/special/cannelloni.webp"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Dine in","value":true},{"@type":"LocationFeatureSpecification","name":"Take out","value":true},{"@type":"LocationFeatureSpecification","name":"Wine by the glass","value":true},{"@type":"LocationFeatureSpecification","name":"Pet Friendly","value":true},{"@type":"LocationFeatureSpecification","name":"Laptop Friendly","value":true},{"@type":"LocationFeatureSpecification","name":"Free Wi-Fi","value":true},{"@type":"LocationFeatureSpecification","name":"Vegetarian Options","value":true},{"@type":"LocationFeatureSpecification","name":"Wine Tasting Experience","value":true}],"knowsAbout":["Georgian wine","international wine","Qvevri wine","syrniki","chizhi bizhi","breakfast","coffee","wine tasting","Georgian winemaking"],"potentialAction":[{"@type":"ReserveAction","name":"Reserve a Table","target":{"@type":"EntryPoint","urlTemplate":"https://chaduna.com/reserve.html","actionPlatform":["https://schema.org/DesktopWebPlatform","https://schema.org/MobileWebPlatform"]},"result":{"@type":"Reservation","name":"Table reservation at Chaduna"}}],"contactPoint":[{"@type":"ContactPoint","contactType":"Reservations","availableLanguage":["English","Russian","Georgian"],"telephone":"+995557629229"},{"@type":"ContactPoint","contactType":"Reservations","availableLanguage":["English","Russian","Georgian"],"url":"https://wa.me/995557629229","name":"WhatsApp"},{"@type":"ContactPoint","contactType":"Reservations","availableLanguage":["English","Russian","Georgian"],"url":"https://t.me/chaduna_wine","name":"Telegram"},{"@type":"ContactPoint","contactType":"Reservations","availableLanguage":["English","Russian","Georgian"],"url":"https://www.instagram.com/cafechaduna","name":"Instagram DM"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Experiences at Chaduna","itemListElement":[{"@type":"Offer","price":"70","priceCurrency":"GEL","name":"Georgian Wine Tasting","url":"https://chaduna.com/wine-tasting.html","description":"Curated wine tasting experience in Tbilisi. 5 wines, Qvevri technology, Georgian winemaking history. 70 GEL per person. Duration: 1.5-2 hours."}]},"hasMenu":"https://chaduna.com/menus/menu_en.html"}</script>
+</head>
     <body class="landing">
     <header class="menu-header">
         <div class="header-left">
             <a href="/">
-                <img src="/assets/img/icons/home-black.svg" alt="Home" class="normal-icon">
-                <img src="/assets/img/icons/home-red.svg" alt="Home" class="hover-icon">
+                <img src="/assets/img/icons/home-black.svg" alt="Home" class="normal-icon" width="28" height="28">
+                <img src="/assets/img/icons/home-red.svg" alt="" aria-hidden="true" class="hover-icon" width="28" height="28">
             </a>
         </div>
         <div class="header-right">
-            <div class="lang-dropdown">
-                <button type="button" onclick="switchLanguage()" class="lang-dropbtn" aria-label="Select Language">
-                    <svg class="icon-svg icon-svg--header" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/img/icons/chaduna-icons.svg#language"/></svg>
-                </button>
-                <div id="langDropdown" class="lang-dropdown-content">
-                    <a href="#" onclick="switchLanguage()">EN / RU</a>
-                </div>
-            </div>
+            <a href="/index_ru.html" hreflang="ru" class="lang-dropbtn" aria-label="Switch to Russian">
+                <svg class="icon-svg icon-svg--header" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/img/icons/chaduna-icons.svg#language"/></svg>
+            </a>
             <button class="burger-btn" onclick="openBurgerMenu()" aria-label="Open menu">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                     <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
@@ -208,7 +161,7 @@
             <a href="/reserve.html" data-nav="reserve">reserve</a>
             <a href="/wine-tasting.html" data-nav="wine-tasting">wine tasting</a>
             <a href="/hub.html" data-nav="hub">.hub</a>
-            <a href="/winyl-sessions/" data-nav="winyl-sessions" onclick="umami.track('Winyl-Sessions-Click')">winyl sessions</a>
+            <a href="/winyl-sessions/" data-nav="winyl-sessions" data-track="Winyl-Sessions-Click">winyl sessions</a>
             <a href="/tbilisi-guide.html" data-nav="tbilisi-guide">Tbilisi Guide</a>
         </div>
         <div class="burger-social-icons">
@@ -257,7 +210,7 @@
             <a href="gallery.html">food gallery</a>
             <a href="reserve.html">reserve a table</a>
             <a href="wine-tasting.html">wine tasting</a>
-            <a href="winyl-sessions/" onclick="umami.track('Winyl-Sessions-Click')">winyl sessions</a>
+            <a href="winyl-sessions/" data-track="Winyl-Sessions-Click">winyl sessions</a>
             <a href="hub.html">.hub</a>
         </div>
 
@@ -314,7 +267,6 @@
     </main>
 
     <footer class="site-footer">Powered by <a href="https://loom.ge/en?utm_source=chaduna">loom.ge</a></footer>
-    <script src="/assets/js/menu.js"></script>
-    <script src="/assets/js/burger-menu.js"></script>
+    <script src="/assets/js/burger-menu.js?v=20261216"></script>
 </body>
 </html>

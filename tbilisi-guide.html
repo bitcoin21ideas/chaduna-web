@@ -12,8 +12,13 @@
     <link rel="alternate" hreflang="ru" href="https://chaduna.com/tbilisi-guide_ru.html" />
     <link rel="alternate" hreflang="x-default" href="https://chaduna.com/tbilisi-guide.html" />
     <meta name="description" content="A curated guide to Tbilisi, featuring the best breakfast spots, wine tasting experiences, and laptop-friendly cafes in the old city.">
-    <link rel="stylesheet" href="/assets/css/style.css">
-    <link rel="stylesheet" href="/assets/css/burger-menu.css">
+    <meta property="og:description" content="A curated guide to Tbilisi, featuring the best breakfast spots, wine tasting experiences, and laptop-friendly cafes in the old city.">
+    <meta property="og:title" content="Chaduna – Tbilisi Guide">
+    <meta property="og:image" content="https://chaduna.com/assets/img/chaduna-og.webp">
+    <meta property="og:url" content="https://chaduna.com/tbilisi-guide.html">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="/assets/css/style.css?v=20261216">
+    <link rel="stylesheet" href="/assets/css/burger-menu.css?v=20261216">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="1686d847-3a61-4404-ad8a-10b20e6cc87a"></script>
 </head>
 <body class="menu" data-page="tbilisi-guide">
@@ -22,18 +27,13 @@
         <div class="header-left">
             <a href="/">
                 <img src="/assets/img/icons/home-black.svg" alt="Home" class="normal-icon">
-                <img src="/assets/img/icons/home-red.svg" alt="Home" class="hover-icon">
+                <img src="/assets/img/icons/home-red.svg" alt="" aria-hidden="true" class="hover-icon">
             </a>
         </div>
         <div class="header-right">
-            <div class="lang-dropdown">
-                <button type="button" onclick="switchLanguage()" class="lang-dropbtn" aria-label="Select Language">
-                    <svg class="icon-svg icon-svg--header" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/img/icons/chaduna-icons.svg#language"/></svg>
-                </button>
-                <div id="langDropdown" class="lang-dropdown-content">
-                    <a href="#" onclick="switchLanguage()">EN / RU</a>
-                </div>
-            </div>
+            <a href="/tbilisi-guide_ru.html" hreflang="ru" class="lang-dropbtn" aria-label="Switch to Russian">
+                <svg class="icon-svg icon-svg--header" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/img/icons/chaduna-icons.svg#language"/></svg>
+            </a>
             <button class="burger-btn" onclick="openBurgerMenu()" aria-label="Open menu">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                     <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
@@ -59,7 +59,7 @@
             <a href="/reserve.html" data-nav="reserve">reserve</a>
             <a href="/wine-tasting.html" data-nav="wine-tasting">wine tasting</a>
             <a href="/hub.html" data-nav="hub">.hub</a>
-            <a href="/winyl-sessions/" data-nav="winyl-sessions" onclick="umami.track('Winyl-Sessions-Click')">winyl sessions</a>
+            <a href="/winyl-sessions/" data-nav="winyl-sessions" data-track="Winyl-Sessions-Click">winyl sessions</a>
             <a href="/tbilisi-guide.html" data-nav="tbilisi-guide">Tbilisi Guide</a>
         </div>
         <div class="burger-social-icons">
@@ -88,28 +88,28 @@
     <main>
     <div class="menu-container wine-tasting-page">
         <a href="/">
-            <img src="/assets/img/logos/chaduna-black@1x.webp" alt="Chaduna Logo" class="menu-logo" width="150" height="192">
+            <img src="/assets/img/logos/chaduna-black@1x.webp" alt="Chaduna — home" class="menu-logo" width="150" height="192">
         </a>
 
-        <h2>Tbilisi Guide</h2>
+        <h1>Tbilisi Guide</h1>
 
         <div class="intro-text">
             <p>Welcome to Tbilisi! This guide aggregates our favorite recommendations to help you make the most of your time in this historic and vibrant city.</p>
         </div>
 
         <section class="tasting-section">
-            <h3>Explore Chaduna Experiences</h3>
+            <h2>Explore Chaduna Experiences</h2>
             <div class="included-items">
                 <div class="included-item">
-                    <a href="/breakfast.html"><h4>Breakfast in Old Tbilisi</h4></a>
+                    <a href="/breakfast.html"><h3>Breakfast in Old Tbilisi</h3></a>
                     <p>Start your day with our signature syrniki and famous chizhi bizhi.</p>
                 </div>
                 <div class="included-item">
-                    <a href="/wine-tasting.html"><h4>Georgian Wine Tasting</h4></a>
+                    <a href="/wine-tasting.html"><h3>Georgian Wine Tasting</h3></a>
                     <p>Discover the rich history of the Cradle of Wine with our curated tasting.</p>
                 </div>
                 <div class="included-item">
-                    <a href="/laptop-friendly-cafe.html"><h4>Laptop-Friendly Workspace</h4></a>
+                    <a href="/laptop-friendly-cafe.html"><h3>Laptop-Friendly Workspace</h3></a>
                     <p>Find the perfect productive atmosphere at our dedicated .hub coworking space.</p>
                 </div>
             </div>
@@ -124,7 +124,6 @@
 
     <footer class="site-footer">Powered by <a href="https://loom.ge/en?utm_source=chaduna">loom.ge</a></footer>
 
-    <script src="/assets/js/burger-menu.js"></script>
-    <script src="/assets/js/menu.js"></script>
+    <script src="/assets/js/burger-menu.js?v=20261216"></script>
 </body>
 </html>

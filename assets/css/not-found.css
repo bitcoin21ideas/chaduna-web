@@ -1,0 +1,136 @@
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    background: var(--color-white);
+    color: var(--color-black);
+    text-align: center;
+}
+
+.header-right[hidden],
+.burger-btn:not([aria-expanded]) {
+    display: none;
+}
+
+main {
+    flex: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 20px 62px;
+}
+
+.brand {
+    display: block;
+    width: clamp(84px, 13vh, 132px);
+    height: auto;
+    margin: 0 auto 32px;
+}
+
+h1 {
+    font-size: clamp(25px, 3.4vw, 35px);
+    font-weight: 500;
+    line-height: 1.28;
+    text-wrap: balance;
+}
+
+.code {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin: 0 auto 20px;
+    color: var(--color-accent);
+    font: 500 clamp(70px, 10vh, 100px)/1.1 var(--font-primary);
+    font-variant-numeric: lining-nums;
+}
+
+.code::before,
+.code::after {
+    content: '';
+    width: 44px;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.65;
+}
+
+.choices {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    margin: 44px auto 0;
+}
+
+.choices .book-btn {
+    font-size: 24px;
+    line-height: 1.2;
+    padding: 13px 32px;
+    width: 260px;
+    margin: 0;
+}
+
+.other {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+.other a {
+    font: 20px/1.3 var(--font-secondary);
+    color: var(--color-black);
+    text-decoration-thickness: 1px;
+    text-decoration-color: #bdaba9;
+    text-underline-offset: 5px;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.other a:hover {
+    color: var(--color-accent);
+    text-decoration-color: currentColor;
+}
+
+main a:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 5px;
+}
+
+@media (max-width: 560px) {
+    main { padding: 25px 15px 50px; }
+    .brand { width: clamp(82px, 12vh, 108px); margin-bottom: 28px; }
+    .code { font-size: 76px; gap: 18px; margin-bottom: 17px; }
+    .code::before, .code::after { width: 36px; }
+    .choices { margin-top: 36px; gap: 11px; }
+    .choices .book-btn { font-size: 22px; max-width: 100%; width: 246px; }
+    .other { gap: 18px; flex-wrap: wrap; }
+    .other a { font-size: 19px; }
+}
+
+@media (max-height: 640px) {
+    main { padding: 16px 14px 26px; }
+    .brand { width: 72px; margin-bottom: 16px; }
+    .code { font-size: 58px; margin-bottom: 12px; }
+    .choices { margin-top: 24px; }
+}
+
+@media (max-height: 430px) and (min-width: 480px) and (orientation: landscape) {
+    main {
+        display: grid;
+        grid-template-columns: 125px max-content;
+        column-gap: 28px;
+        align-content: center;
+        padding: 10px 12px;
+    }
+
+    .brand { grid-row: 1 / 3; width: 95px; margin: 0 auto; }
+    .code { font-size: 44px; margin-bottom: 9px; }
+    h1 { font-size: 22px; }
+    .choices { gap: 2px; margin: 14px auto 0; }
+    .choices .book-btn { font-size: 20px; padding: 10px 24px; }
+    .other a { font-size: 18px; }
+}

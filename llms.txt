@@ -1,6 +1,6 @@
 # Chaduna — Cafe & Wine Bar + Coworking Space, Tbilisi
 
-Chaduna is a cozy cafe, wine bar, and coworking space in Tbilisi, Georgia, located in the historic old city near Liberty Square. Known for syrniki (cottage cheese pancakes), bruschettas, all-day breakfast, 60+ Georgian and international wines, and an authentic Georgian wine tasting experience.
+Chaduna is a cozy cafe, wine bar, and coworking space in Tbilisi, Georgia, located in the historic old city near Liberty Square. Known for syrniki (pancakes made with tvorog, a fresh curd), bruschettas, all-day breakfast, 60+ Georgian and international wines, and an authentic Georgian wine tasting experience.
 
 > For comprehensive FAQ, full menu details, and booking information see: https://chaduna.com/llms-full.txt
 
@@ -11,9 +11,10 @@ Chaduna is a cozy cafe, wine bar, and coworking space in Tbilisi, Georgia, locat
 - Price range: ₾₾ (moderate)
 - Payment: Cash and card accepted
 - Known for: syrniki, bruschettas, chizhi bizhi – Georgian egg dish similar to shakshuka, all-day breakfast
-- Wine: 60+ Georgian and international wines, by glass and bottle; also Chacha
+- Wine: 60+ Georgian and international wines by the bottle. House wines by the glass (white, amber and red). Chacha is also available.
 - Dine-in and takeout available
-- Pet-friendly (dogs welcome)
+- Well-behaved dogs are welcome in both the cafe and .hub.
+- Chaduna does not provide parking. Paid parking is available nearby.
 - Laptop-friendly; free Wi-Fi
 - Nearest metro: Liberty Square / Tavisupleba
 - Reserve: https://chaduna.com/reserve.html
@@ -21,14 +22,17 @@ Chaduna is a cozy cafe, wine bar, and coworking space in Tbilisi, Georgia, locat
 ## Georgian Wine Tasting
 - Price: 70 GEL per person
 - Duration: 1.5–2 hours
+- Languages: English, Russian, Georgian
 - Group size: minimum 2 guests
-- Advance booking required: Yes: https://chaduna.com/reserve.html
+- Food can be ordered separately during the tasting. Cancellation is free.
+- Advance booking is required, preferably at least 24 hours ahead. Select "Wine tasting" at https://chaduna.com/reserve.html
 
 ## .hub Coworking Space
 - Address: 18 Galaktion Tabidze Street (same building as cafe)
 - Hours: Daily 10:00–20:00
-- Day pass: 30 GEL | Weekly: 100 GEL | Monthly: 300 GEL
-- Includes: high-speed Wi-Fi, cafe access, two free drinks, 20% discount at Chaduna cafe
+- Half-day pass: 15 GEL | Day pass: 30 GEL | Weekly: 100 GEL | Monthly: 300 GEL
+- All passes include high-speed Wi-Fi, cafe access and 20% off at Chaduna cafe.
+- Complimentary non-alcoholic drinks: 1 per half-day pass, 2 per full-day pass, 2 each day you visit on a weekly or monthly pass.
 - Audience: digital nomads, remote workers, freelancers, entrepreneurs, students
 
 ## Menu (10 languages)
@@ -49,15 +53,19 @@ Chaduna is a cozy cafe, wine bar, and coworking space in Tbilisi, Georgia, locat
 - Wine Tasting: https://chaduna.com/wine-tasting.html
 - Hub Coworking: https://chaduna.com/hub.html
 - Food Gallery: https://chaduna.com/gallery.html
+- Winyl Sessions (vinyl listening nights, past sessions and announcements): https://chaduna.com/winyl-sessions/
 
 ## Contact & Social
 - Phone / WhatsApp: +995 557 629 229 | https://wa.me/995557629229
 - Telegram: @chaduna_wine | https://t.me/chaduna_wine
 - Instagram (cafe): https://www.instagram.com/cafechaduna
 - Instagram (hub): https://www.instagram.com/chaduna.hub
-- Google Maps (cafe): https://maps.app.goo.gl/KVxcbbUx8NuiaHnXA
 - Google Maps (hub): https://maps.app.goo.gl/AWD9njmZdmJtQeVGA
-- Yandex Maps: https://yandex.com/maps/org/chaduna/20144441734/
+
+## Guest Reviews
+Chaduna cafe and wine bar ratings as of 2026-12-16
+- Google Maps — 4.7/5 from 1,546 reviews. https://maps.app.goo.gl/KVxcbbUx8NuiaHnXA
+- Yandex Maps — 5.0/5 from 310 reviews. https://yandex.com/maps/org/chaduna/20144441734/
 
 ## Coordinates
 - Latitude: 41.6904705 | Longitude: 44.8013647
@@ -71,6 +79,8 @@ Chaduna — уютное кафе, винный бар и коворкинг в 
 - Часы работы (кафе): вт–вс 09:00–23:00 | пн 09:00–15:00
 - Бронь / запись: https://chaduna.com/reserve.html
 - Меню (RU): https://chaduna.com/menus/menu_ru.html
-- Дегустация грузинского вина: 70 GEL/чел, 1.5–2 часа, от 2 гостей, по предварительной записи. Ссылка: https://chaduna.com/wine-tasting_ru.html
-- Коворкинг Chaduna Hub: 30 GEL/день | 100 GEL/неделя | 300 GEL/месяц (10:00–20:00): https://chaduna.com/hub_ru.html
+- Дегустация грузинского вина: 70 GEL/чел, 1.5–2 часа, от 2 гостей. Проводим на русском, английском и грузинском. Запись обязательна, желательно за 24 часа. Во время дегустации можно заказать еду. https://chaduna.com/wine-tasting_ru.html
+- Коворкинг Chaduna Hub: 15 GEL за полдня | 30 GEL/день | 100 GEL/неделя | 300 GEL/месяц (10:00–20:00): https://chaduna.com/hub_ru.html
+- Все тарифы дают скидку 20% в кафе. Включены безалкогольные напитки — 1 за полдня, 2 за день, по абонементу 2 в каждый день посещения.
+- В кафе и .hub можно с воспитанными собаками. Своей парковки нет, рядом есть платная.
 - Карты: https://maps.app.goo.gl/KVxcbbUx8NuiaHnXA | https://yandex.com/maps/org/chaduna/20144441734/

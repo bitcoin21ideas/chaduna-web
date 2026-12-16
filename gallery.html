@@ -9,8 +9,15 @@
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <title>Chaduna Food Gallery</title>
     <link rel="canonical" href="https://chaduna.com/gallery.html" />
-    <link rel="stylesheet" href="/assets/css/style.css">
-    <link rel="stylesheet" href="/assets/css/burger-menu.css">
+    <script>
+        // Apply before the first layout so the browser doesn't fetch the entire grid.
+        if ('IntersectionObserver' in window && 'loading' in HTMLImageElement.prototype &&
+            window.CSS && CSS.supports('aspect-ratio', '1')) {
+            document.documentElement.classList.add('defer-gallery');
+        }
+    </script>
+    <link rel="stylesheet" href="/assets/css/style.css?v=20261216">
+    <link rel="stylesheet" href="/assets/css/burger-menu.css?v=20261216">
     <meta property="og:title" content="Chaduna Food Gallery">
     <meta property="og:description" content="Chaduna café and wine bar in the old town near Liberty Square. Famous for syrniki, bruschetta, all-day breakfast, and over 60 kinds of wine.">
     <meta property="og:image" content="https://chaduna.com/assets/img/chaduna-og.webp">
@@ -20,63 +27,20 @@
     <meta name="twitter:title" content="Chaduna Food Gallery">
     <meta name="twitter:description" content="Explore the food gallery of Chaduna café and wine bar in the old town near Liberty Square. Famous for syrniki, bruschetta, all-day breakfast, and 60+ wines.">
     <meta name="twitter:image" content="https://chaduna.com/assets/img/chaduna-og.webp">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "@id": "https://chaduna.com#business",
-  "name": "Chaduna",
-  "url": "https://chaduna.com",
-  "telephone": "+995557629229",
-  "priceRange": "₾₾",
-  "servesCuisine": ["International", "Breakfast", "Coffee", "Wine"],
-  "hasMap": "https://maps.app.goo.gl/KVxcbbUx8NuiaHnXA",
-  "sameAs": [
-    "https://www.instagram.com/cafechaduna",
-    "https://www.google.com/maps/place/Chaduna/@41.6906646,44.8008924,17z/data=!4m6!3m5!1s0x40440daa8cec339d:0x9d8e3e318703149c!8m2!3d41.6904705!4d44.8013647!16s%2Fg%2F11j3kfxyql",
-    "https://t.me/chaduna_wine",
-    "https://wa.me/995557629229",
-    "https://yandex.com/maps/org/chaduna/20144441734/"
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "18 Galaktion Tabidze Street",
-    "addressLocality": "Tbilisi",
-    "addressRegion": "Tbilisi",
-    "postalCode": "0108",
-    "addressCountry": "GE"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 41.6904705,
-    "longitude": 44.8013647
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": "09:00",
-      "closes": "15:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "09:00",
-      "closes": "23:00"
-    }
-  ]
-}
-    </script>
     <link rel="preconnect" href="https://cloud.umami.is">
-    <script defer src="/assets/js/structured-data.js"></script>
+    <script defer src="/assets/js/lightbox.js"></script>
+    <script defer src="/assets/js/gallery.js" onerror="document.documentElement.classList.remove('defer-gallery')"></script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="1686d847-3a61-4404-ad8a-10b20e6cc87a"></script>
+    <script type="application/ld+json" data-generated>{"@context":"https://schema.org","@type":"Restaurant","@id":"https://chaduna.com#business","name":"Chaduna","url":"https://chaduna.com/","description":"Chaduna - Cozy cafe and wine bar in old city of Tbilisi. Famous for 60+ kinds of wine and all-day breakfast. Dine in or take out.","telephone":"+995557629229","address":{"@type":"PostalAddress","streetAddress":"18 Galaktion Tabidze Street","addressLocality":"Tbilisi","addressRegion":"Tbilisi","postalCode":"0108","addressCountry":"GE"},"geo":{"@type":"GeoCoordinates","latitude":41.6904705,"longitude":44.8013647},"priceRange":"₾₾","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"09:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"23:00"}],"alternateName":["Cafe Chaduna","Chaduna Wine Bar","Chaduna Cafe & Wine Bar"],"acceptsReservations":true,"paymentAccepted":["Cash","Credit Card"],"currenciesAccepted":"GEL","servesCuisine":["International","Breakfast","Coffee","Wine"],"hasMap":"https://maps.app.goo.gl/KVxcbbUx8NuiaHnXA","sameAs":["https://www.instagram.com/cafechaduna","https://www.google.com/maps/place/Chaduna/@41.6906646,44.8008924,17z/data=!4m6!3m5!1s0x40440daa8cec339d:0x9d8e3e318703149c!8m2!3d41.6904705!4d44.8013647!16s%2Fg%2F11j3kfxyql","https://t.me/chaduna_wine","https://wa.me/995557629229","https://yandex.com/maps/org/chaduna/20144441734/"],"image":["https://chaduna.com/assets/img/chaduna-og.webp","https://chaduna.com/assets/img/food/all-dishes.webp","https://chaduna.com/assets/img/food/selection.webp","https://chaduna.com/assets/img/food/bruschettas.webp","https://chaduna.com/assets/img/food/breakfast/chizhi-bizhi.webp","https://chaduna.com/assets/img/food/breakfast/frittata.webp","https://chaduna.com/assets/img/food/breakfast/scrambled-eggs.webp","https://chaduna.com/assets/img/food/breakfast/syrniki.webp","https://chaduna.com/assets/img/food/breakfast/chicken-quesadilla.webp","https://chaduna.com/assets/img/food/breakfast/veggie-quesadilla.webp","https://chaduna.com/assets/img/food/bruschetta/carrot-br.webp","https://chaduna.com/assets/img/food/bruschetta/pesto-br.webp","https://chaduna.com/assets/img/food/bruschetta/champignon-br.webp","https://chaduna.com/assets/img/food/bruschetta/spinach-br.webp","https://chaduna.com/assets/img/food/bruschetta/bacon-br.webp","https://chaduna.com/assets/img/food/special/tomato-salad.webp","https://chaduna.com/assets/img/food/special/potato.webp","https://chaduna.com/assets/img/food/special/veggie-casserole.webp","https://chaduna.com/assets/img/food/special/cannelloni.webp"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Dine in","value":true},{"@type":"LocationFeatureSpecification","name":"Take out","value":true},{"@type":"LocationFeatureSpecification","name":"Wine by the glass","value":true},{"@type":"LocationFeatureSpecification","name":"Pet Friendly","value":true},{"@type":"LocationFeatureSpecification","name":"Laptop Friendly","value":true},{"@type":"LocationFeatureSpecification","name":"Free Wi-Fi","value":true},{"@type":"LocationFeatureSpecification","name":"Vegetarian Options","value":true},{"@type":"LocationFeatureSpecification","name":"Wine Tasting Experience","value":true}],"knowsAbout":["Georgian wine","international wine","Qvevri wine","syrniki","chizhi bizhi","breakfast","coffee","wine tasting","Georgian winemaking"],"potentialAction":[{"@type":"ReserveAction","name":"Reserve a Table","target":{"@type":"EntryPoint","urlTemplate":"https://chaduna.com/reserve.html","actionPlatform":["https://schema.org/DesktopWebPlatform","https://schema.org/MobileWebPlatform"]},"result":{"@type":"Reservation","name":"Table reservation at Chaduna"}}],"contactPoint":[{"@type":"ContactPoint","contactType":"Reservations","availableLanguage":["English","Russian","Georgian"],"telephone":"+995557629229"},{"@type":"ContactPoint","contactType":"Reservations","availableLanguage":["English","Russian","Georgian"],"url":"https://wa.me/995557629229","name":"WhatsApp"},{"@type":"ContactPoint","contactType":"Reservations","availableLanguage":["English","Russian","Georgian"],"url":"https://t.me/chaduna_wine","name":"Telegram"},{"@type":"ContactPoint","contactType":"Reservations","availableLanguage":["English","Russian","Georgian"],"url":"https://www.instagram.com/cafechaduna","name":"Instagram DM"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Experiences at Chaduna","itemListElement":[{"@type":"Offer","price":"70","priceCurrency":"GEL","name":"Georgian Wine Tasting","url":"https://chaduna.com/wine-tasting.html","description":"Curated wine tasting experience in Tbilisi. 5 wines, Qvevri technology, Georgian winemaking history. 70 GEL per person. Duration: 1.5-2 hours."}]},"hasMenu":"https://chaduna.com/menus/menu_en.html"}</script>
+    <script type="application/ld+json" data-generated>{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://chaduna.com/gallery.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chaduna.com/"},{"@type":"ListItem","position":2,"name":"Gallery","item":"https://chaduna.com/gallery.html"}]}</script>
+    <script type="application/json" id="gallery-labels" data-generated>{"ar":{"captions":{"chizhi-bizhi":"Chizhi Bizhi","frittata":"فريتاتا","scrambled-eggs":"بيض مخفوق","syrniki":"سيرنيكي","chicken-quesadilla":"كاساديا — دجاج","veggie-quesadilla":"كاساديا — خضار","carrot-bruschetta":"بروشيتا الجزر","pesto-bruschetta":"بروشيتا البيستو","champignon-bruschetta":"بروشيتا الفطر","spinach-bruschetta":"بروشيتا السبانخ","bacon-bruschetta":"بروشيتا البيكون والتفاح","tomato-salad":"سلطة الطماطم","potato-with-bacon":"بطاطس مع البيكون","veggie-casserole":"طاجن الخضار","cannelloni":"كانيلوني"},"headings":["الإفطار","بروشيتا","Chaduna خاص","الحلوى"],"nav":{"home":"الرئيسية","menu":"القائمة","gallery":"معرض الصور","reserve":"احجز طاولة","wine-tasting":"تذوّق النبيذ","hub":".hub","winyl-sessions":"winyl sessions","tbilisi-guide":"دليل تبليسي"},"controls":{"burger-btn":"فتح القائمة","burger-sidebar":"التنقل في الموقع","burger-close":"إغلاق القائمة","map":"الموقع","phone":"الهاتف"},"reserve":"احجز طاولة الآن","tasting":"اكتشف تذوق النبيذ"},"de":{"captions":{"chizhi-bizhi":"Chizhi Bizhi","frittata":"Frittata","scrambled-eggs":"Rührei","syrniki":"Syrniki","chicken-quesadilla":"Quesadilla — Hähnchen","veggie-quesadilla":"Quesadilla — Gemüse","carrot-bruschetta":"Karotten Bruschetta","pesto-bruschetta":"Pesto Bruschetta","champignon-bruschetta":"Champignon Bruschetta","spinach-bruschetta":"Spinat Bruschetta","bacon-bruschetta":"Speck und Apfel Bruschetta","tomato-salad":"Tomatensalat","potato-with-bacon":"Kartoffel mit Speck","veggie-casserole":"Gemüseauflauf","cannelloni":"Cannelloni"},"headings":["Frühstück","Bruschetta","Chaduna Spezial","Dessert"],"nav":{"home":"Startseite","menu":"Speisekarte","gallery":"Galerie","reserve":"Reservieren","wine-tasting":"Weinprobe","hub":".hub","winyl-sessions":"winyl sessions","tbilisi-guide":"Tiflis-Reiseführer"},"controls":{"burger-btn":"Menü öffnen","burger-sidebar":"Seitennavigation","burger-close":"Menü schließen","map":"Standort","phone":"Telefon"},"reserve":"Jetzt Tisch reservieren","tasting":"Weinverkostung entdecken"},"es":{"captions":{"chizhi-bizhi":"Chizhi Bizhi","frittata":"Frittata","scrambled-eggs":"Huevos revueltos","syrniki":"Syrniki","chicken-quesadilla":"Quesadilla — Pollo","veggie-quesadilla":"Quesadilla — Verduras","carrot-bruschetta":"Bruschetta de zanahoria","pesto-bruschetta":"Bruschetta de pesto","champignon-bruschetta":"Bruschetta de champiñones","spinach-bruschetta":"Bruschetta de espinacas","bacon-bruschetta":"Bruschetta de bacon y manzana","tomato-salad":"Ensalada de tomate","potato-with-bacon":"Patatas con bacon","veggie-casserole":"Cazuela de verduras","cannelloni":"Cannelloni"},"headings":["Desayuno","Bruschetta","Chaduna Especial","Postre"],"nav":{"home":"inicio","menu":"menú","gallery":"galería","reserve":"reservar","wine-tasting":"cata de vinos","hub":".hub","winyl-sessions":"winyl sessions","tbilisi-guide":"guía de Tiflis"},"controls":{"burger-btn":"Abrir menú","burger-sidebar":"Navegación del sitio","burger-close":"Cerrar menú","map":"Ubicación","phone":"Teléfono"},"reserve":"Reservar mesa ahora","tasting":"Descubrir cata de vinos"},"fr":{"captions":{"chizhi-bizhi":"Chizhi Bizhi","frittata":"Frittata","scrambled-eggs":"Œufs brouillés","syrniki":"Syrniki","chicken-quesadilla":"Quesadilla — Poulet","veggie-quesadilla":"Quesadilla — Légumes","carrot-bruschetta":"Bruschetta aux carottes","pesto-bruschetta":"Bruschetta au pesto","champignon-bruschetta":"Bruschetta aux champignons","spinach-bruschetta":"Bruschetta aux épinards","bacon-bruschetta":"Bruschetta bacon et pomme","tomato-salad":"Salade de tomates","potato-with-bacon":"Pommes de terre au bacon","veggie-casserole":"Gratin de légumes","cannelloni":"Cannelloni"},"headings":["Petit déjeuner","Bruschetta","Chaduna Spécial","Dessert"],"nav":{"home":"accueil","menu":"menu","gallery":"galerie","reserve":"réserver","wine-tasting":"dégustation de vins","hub":".hub","winyl-sessions":"winyl sessions","tbilisi-guide":"guide de Tbilissi"},"controls":{"burger-btn":"Ouvrir le menu","burger-sidebar":"Navigation du site","burger-close":"Fermer le menu","map":"Emplacement","phone":"Téléphone"},"reserve":"Réserver une table maintenant","tasting":"Découvrir la dégustation de vins"},"it":{"captions":{"chizhi-bizhi":"Chizhi Bizhi","frittata":"Frittata","scrambled-eggs":"Uova strapazzate","syrniki":"Syrniki","chicken-quesadilla":"Quesadilla — Pollo","veggie-quesadilla":"Quesadilla — Verdure","carrot-bruschetta":"Bruschetta alle carote","pesto-bruschetta":"Bruschetta al pesto","champignon-bruschetta":"Bruschetta ai funghi","spinach-bruschetta":"Bruschetta agli spinaci","bacon-bruschetta":"Bruschetta bacon e mela","tomato-salad":"Insalata di pomodori","potato-with-bacon":"Patate con bacon","veggie-casserole":"Casseruola di verdure","cannelloni":"Cannelloni"},"headings":["Colazione","Bruschetta","Chaduna Speciale","Dessert"],"nav":{"home":"home","menu":"menù","gallery":"galleria","reserve":"prenota","wine-tasting":"degustazione di vini","hub":".hub","winyl-sessions":"winyl sessions","tbilisi-guide":"guida di Tbilisi"},"controls":{"burger-btn":"Apri il menu","burger-sidebar":"Navigazione del sito","burger-close":"Chiudi il menu","map":"Posizione","phone":"Telefono"},"reserve":"Prenota un tavolo ora","tasting":"Scopri la degustazione di vini"},"ka":{"captions":{"chizhi-bizhi":"ჩიჟი-ბიჟი","frittata":"ფრიტატა","scrambled-eggs":"კვერცხის ფაფა","syrniki":"სირნიკი","chicken-quesadilla":"ქესადილია — ქათამი","veggie-quesadilla":"ქესადილია — ბოსტნეული","carrot-bruschetta":"სტაფილოს ბრუსკეტა","pesto-bruschetta":"პესტოს ბრუსკეტა","champignon-bruschetta":"სოკოს ბრუსკეტა","spinach-bruschetta":"ისპანახის ბრუსკეტა","bacon-bruschetta":"ბეკონისა და ვაშლის ბრუსკეტა","tomato-salad":"პომიდვრის სალათი","potato-with-bacon":"კარტოფილი ბეკონით","veggie-casserole":"ბოსტნეულის კასროლი","cannelloni":"კანელონი"},"headings":["საუზმე","ბრუსკეტა","Chaduna სპეციალური","დესერტი"],"nav":{"home":"მთავარი","menu":"მენიუ","gallery":"გალერეა","reserve":"დაჯავშნა","wine-tasting":"ღვინის დეგუსტაცია","hub":".hub","winyl-sessions":"winyl sessions","tbilisi-guide":"თბილისის გზამკვლევი"},"controls":{"burger-btn":"მენიუს გახსნა","burger-sidebar":"საიტის ნავიგაცია","burger-close":"მენიუს დახურვა","map":"მდებარეობა","phone":"ტელეფონი"},"reserve":"დაჯავშნე მაგიდა ახლა","tasting":"გაეცანი ღვინის დეგუსტაციას"},"ru":{"captions":{"chizhi-bizhi":"Чижи-бижи","frittata":"Фриттата","scrambled-eggs":"Скрэмбл","syrniki":"Сырники","chicken-quesadilla":"Кесадилья — Куриная","veggie-quesadilla":"Кесадилья — Овощная","carrot-bruschetta":"Брускетта с морковью","pesto-bruschetta":"Брускетта с песто","champignon-bruschetta":"Брускетта с шампиньонами","spinach-bruschetta":"Брускетта со шпинатом","bacon-bruschetta":"Брускетта с беконом и яблоком","tomato-salad":"Салат из помидоров","potato-with-bacon":"Картофель с беконом","veggie-casserole":"Овощная запеканка","cannelloni":"Каннеллони"},"headings":["Завтрак","Брускетта","Chaduna Special","Десерт"],"nav":{"home":"главная","menu":"меню","gallery":"галерея","reserve":"бронирование","wine-tasting":"дегустация","hub":".hub","winyl-sessions":"winyl sessions","tbilisi-guide":"Гид по Тбилиси"},"controls":{"burger-btn":"Открыть меню","burger-sidebar":"Навигация по сайту","burger-close":"Закрыть меню","map":"Карта","phone":"Телефон"},"reserve":"Забронировать столик","tasting":"Дегустация вин"},"tr":{"captions":{"chizhi-bizhi":"Chizhi Bizhi","frittata":"Frittata","scrambled-eggs":"Çırpılmış Yumurta","syrniki":"Syrniki","chicken-quesadilla":"Quesadilla — Tavuk","veggie-quesadilla":"Quesadilla — Sebze","carrot-bruschetta":"Havuç Bruschetta","pesto-bruschetta":"Pesto Bruschetta","champignon-bruschetta":"Mantar Bruschetta","spinach-bruschetta":"Ispanak Bruschetta","bacon-bruschetta":"Bacon ve Elmalı Bruschetta","tomato-salad":"Domates Salatası","potato-with-bacon":"Baconlı Patates","veggie-casserole":"Sebze Güveç","cannelloni":"Cannelloni"},"headings":["Kahvaltı","Bruschetta","Chaduna Özel","Tatlı"],"nav":{"home":"ana sayfa","menu":"menü","gallery":"galeri","reserve":"rezervasyon","wine-tasting":"şarap tadımı","hub":".hub","winyl-sessions":"winyl sessions","tbilisi-guide":"Tiflis rehberi"},"controls":{"burger-btn":"Menüyü aç","burger-sidebar":"Site gezintisi","burger-close":"Menüyü kapat","map":"Konum","phone":"Telefon"},"reserve":"Şimdi masa rezervasyonu yap","tasting":"Şarap tadımını keşfet"},"zh":{"captions":{"chizhi-bizhi":"Chizhi Bizhi","frittata":"意式烘蛋","scrambled-eggs":"炒鸡蛋","syrniki":"俄式凝乳饼","chicken-quesadilla":"墨西哥芝士夹饼（Quesadilla） — 鸡肉","veggie-quesadilla":"墨西哥芝士夹饼（Quesadilla） — 蔬菜","carrot-bruschetta":"胡萝卜意式烤面包","pesto-bruschetta":"青酱意式烤面包","champignon-bruschetta":"蘑菇意式烤面包","spinach-bruschetta":"菠菜意式烤面包","bacon-bruschetta":"培根苹果意式烤面包","tomato-salad":"番茄沙拉","potato-with-bacon":"培根土豆","veggie-casserole":"蔬菜砂锅","cannelloni":"卡内洛尼"},"headings":["早餐","意式烤面包","Chaduna 特色","甜品"],"nav":{"home":"首页","menu":"菜单","gallery":"图库","reserve":"订位","wine-tasting":"葡萄酒品鉴","hub":".hub","winyl-sessions":"winyl sessions","tbilisi-guide":"第比利斯指南"},"controls":{"burger-btn":"打开菜单","burger-sidebar":"网站导航","burger-close":"关闭菜单","map":"位置","phone":"电话"},"reserve":"立即预订餐桌","tasting":"探索品酒体验"}}</script>
 </head>
 <body class="menu" data-page="gallery">
     <header class="menu-header">
         <div class="header-left">
             <a href="/">
                 <img src="/assets/img/icons/home-black.svg" alt="Home" class="normal-icon">
-                <img src="/assets/img/icons/home-red.svg" alt="Home" class="hover-icon">
+                <img src="/assets/img/icons/home-red.svg" alt="" aria-hidden="true" class="hover-icon">
             </a>
         </div>
         <div class="header-right">
@@ -105,7 +69,7 @@
             <a href="/reserve.html" data-nav="reserve">reserve</a>
             <a href="/wine-tasting.html" data-nav="wine-tasting">wine tasting</a>
             <a href="/hub.html" data-nav="hub">.hub</a>
-            <a href="/winyl-sessions/" data-nav="winyl-sessions" onclick="umami.track('Winyl-Sessions-Click')">winyl sessions</a>
+            <a href="/winyl-sessions/" data-nav="winyl-sessions" data-track="Winyl-Sessions-Click">winyl sessions</a>
             <a href="/tbilisi-guide.html" data-nav="tbilisi-guide">Tbilisi Guide</a>
         </div>
         <div class="burger-social-icons">
@@ -138,17 +102,32 @@
                  srcset="/assets/img/logos/chaduna-black@1x.webp 1x,
                          /assets/img/logos/chaduna-black@2x.webp 2x"
                  sizes="(max-width: 768px) 120px, 150px"
-                 alt="Chaduna Logo" 
+                 alt="Chaduna — home"
                  class="menu-logo"
                  width="150" 
                  height="192">
         </a>
 
         <h1 class="gallery-page-title">Food Gallery</h1>
-        <div class="gallery-grid">
-            <img src="/assets/img/food/all-dishes-thumb.webp" data-full="/assets/img/food/all-dishes.webp" sizes="(max-width: 600px) 181px, 300px" alt="All dishes" onclick="openLightbox(this)" width="300" height="200" loading="eager">
-            <img src="/assets/img/food/selection-thumb.webp" data-full="/assets/img/food/selection.webp" sizes="(max-width: 600px) 181px, 300px" alt="Chaduna dishes" onclick="openLightbox(this)" width="300" height="200" loading="eager">
-            <img src="/assets/img/food/bruschettas-thumb.webp" data-full="/assets/img/food/bruschettas.webp" sizes="(max-width: 600px) 181px, 300px" alt="All Bruschettas" onclick="openLightbox(this)" width="300" height="200" loading="eager">
+        <div class="gallery-grid gallery-intro">
+            <a class="gallery-photo" id="all-dishes" href="/assets/img/food/all-dishes.webp">
+                <img src="/assets/img/previews/all-dishes-thumb-400.webp"
+                     srcset="/assets/img/previews/all-dishes-thumb-400.webp 400w, /assets/img/previews/all-dishes-thumb-800.webp 800w"
+                     sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 840px) calc(75vw - 45px), 585px"
+                     alt="All dishes" width="400" height="248" loading="lazy" fetchpriority="high">
+            </a>
+            <a class="gallery-photo" id="selection" href="/assets/img/food/selection.webp">
+                <img src="/assets/img/previews/selection-thumb-400.webp"
+                     srcset="/assets/img/previews/selection-thumb-400.webp 400w, /assets/img/previews/selection-thumb-600.webp 600w"
+                     sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc(25vw - 15px), 195px"
+                     alt="Chaduna dishes" width="400" height="478" loading="lazy">
+            </a>
+            <a class="gallery-photo" id="bruschettas" href="/assets/img/food/bruschettas.webp">
+                <img src="/assets/img/previews/bruschettas-thumb-400.webp"
+                     srcset="/assets/img/previews/bruschettas-thumb-400.webp 400w, /assets/img/previews/bruschettas-thumb-600.webp 600w"
+                     sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc(25vw - 15px), 195px"
+                     alt="All Bruschettas" width="400" height="400" loading="lazy">
+            </a>
         </div>
 
         <div class="menu-cta">
@@ -159,249 +138,167 @@
 
         <div class="gallery-grid">
             <div class="gallery-item" id="chizhi-bizhi">
-                <img src="/assets/img/food/breakfast/chizhi-bizhi-thumb.webp" data-full="/assets/img/food/breakfast/chizhi-bizhi.webp" sizes="(max-width: 600px) 181px, 300px" alt="Chizhi Bizhi" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/breakfast/chizhi-bizhi.webp">
+                    <img src="/assets/img/previews/chizhi-bizhi-thumb-400.webp"
+                         srcset="/assets/img/previews/chizhi-bizhi-thumb-400.webp 400w, /assets/img/previews/chizhi-bizhi-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Chizhi Bizhi" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Chizhi Bizhi</p>
             </div>
             <div class="gallery-item" id="frittata">
-                <img src="/assets/img/food/breakfast/frittata-thumb.webp" data-full="/assets/img/food/breakfast/frittata.webp" sizes="(max-width: 600px) 181px, 300px" alt="Frittata" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/breakfast/frittata.webp">
+                    <img src="/assets/img/previews/frittata-thumb-400.webp"
+                         srcset="/assets/img/previews/frittata-thumb-400.webp 400w, /assets/img/previews/frittata-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Frittata" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Frittata</p>
             </div>
             <div class="gallery-item" id="scrambled-eggs">
-                <img src="/assets/img/food/breakfast/scrambled-eggs-thumb.webp" data-full="/assets/img/food/breakfast/scrambled-eggs.webp" sizes="(max-width: 600px) 181px, 300px" alt="Scrambled Eggs" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/breakfast/scrambled-eggs.webp">
+                    <img src="/assets/img/previews/scrambled-eggs-thumb-400.webp"
+                         srcset="/assets/img/previews/scrambled-eggs-thumb-400.webp 400w, /assets/img/previews/scrambled-eggs-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Scrambled Eggs" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Scrambled Eggs</p>
             </div>
             <div class="gallery-item" id="syrniki">
-                <img src="/assets/img/food/breakfast/syrniki-thumb.webp" data-full="/assets/img/food/breakfast/syrniki.webp" sizes="(max-width: 600px) 181px, 300px" alt="Syrniki" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/breakfast/syrniki.webp">
+                    <img src="/assets/img/previews/syrniki-thumb-400.webp"
+                         srcset="/assets/img/previews/syrniki-thumb-400.webp 400w, /assets/img/previews/syrniki-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Syrniki" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Syrniki</p>
             </div>
             <div class="gallery-item" id="chicken-quesadilla">
-                <img src="/assets/img/food/breakfast/chicken-quesadilla-thumb.webp" data-full="/assets/img/food/breakfast/chicken-quesadilla.webp" sizes="(max-width: 600px) 181px, 300px" alt="Chicken Quesadilla" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/breakfast/chicken-quesadilla.webp">
+                    <img src="/assets/img/previews/chicken-quesadilla-thumb-400.webp"
+                         srcset="/assets/img/previews/chicken-quesadilla-thumb-400.webp 400w, /assets/img/previews/chicken-quesadilla-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Chicken Quesadilla" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Chicken Quesadilla</p>
             </div>
             <div class="gallery-item" id="veggie-quesadilla">
-                <img src="/assets/img/food/breakfast/veggie-quesadilla-thumb.webp" data-full="/assets/img/food/breakfast/veggie-quesadilla.webp" sizes="(max-width: 600px) 181px, 300px" alt="Veggie Quesadilla" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/breakfast/veggie-quesadilla.webp">
+                    <img src="/assets/img/previews/veggie-quesadilla-thumb-400.webp"
+                         srcset="/assets/img/previews/veggie-quesadilla-thumb-400.webp 400w, /assets/img/previews/veggie-quesadilla-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Veggie Quesadilla" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Veggie Quesadilla</p>
             </div>
         </div>
 
         <div class="menu-cta">
-            <a href="/reserve.html" class="book-btn" onclick="umami.track('Book-Now-Click')">Book a table now</a>
+            <a href="/reserve.html" class="book-btn" data-track="Book-Now-Click">Book a table now</a>
         </div>
 
         <h2>Bruschetta</h2>
 
         <div class="gallery-grid">
             <div class="gallery-item" id="carrot-bruschetta">
-                <img src="/assets/img/food/bruschetta/carrot-br-thumb.webp" data-full="/assets/img/food/bruschetta/carrot-br.webp" sizes="(max-width: 600px) 181px, 300px" alt="Carrot Bruschetta" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/bruschetta/carrot-br.webp">
+                    <img src="/assets/img/previews/carrot-br-thumb-400.webp"
+                         srcset="/assets/img/previews/carrot-br-thumb-400.webp 400w, /assets/img/previews/carrot-br-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Carrot Bruschetta" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Carrot Bruschetta</p>
             </div>
             <div class="gallery-item" id="pesto-bruschetta">
-                <img src="/assets/img/food/bruschetta/pesto-br-thumb.webp" data-full="/assets/img/food/bruschetta/pesto-br.webp" sizes="(max-width: 600px) 181px, 300px" alt="Pesto Bruschetta" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/bruschetta/pesto-br.webp">
+                    <img src="/assets/img/previews/pesto-br-thumb-400.webp"
+                         srcset="/assets/img/previews/pesto-br-thumb-400.webp 400w, /assets/img/previews/pesto-br-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Pesto Bruschetta" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Pesto Bruschetta</p>
             </div>
             <div class="gallery-item" id="champignon-bruschetta">
-                <img src="/assets/img/food/bruschetta/champignon-br-thumb.webp" data-full="/assets/img/food/bruschetta/champignon-br.webp" sizes="(max-width: 600px) 181px, 300px" alt="Champignon Bruschetta" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/bruschetta/champignon-br.webp">
+                    <img src="/assets/img/previews/champignon-br-thumb-400.webp"
+                         srcset="/assets/img/previews/champignon-br-thumb-400.webp 400w, /assets/img/previews/champignon-br-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Champignon Bruschetta" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Champignon Bruschetta</p>
             </div>
             <div class="gallery-item" id="spinach-bruschetta">
-                <img src="/assets/img/food/bruschetta/spinach-br-thumb.webp" data-full="/assets/img/food/bruschetta/spinach-br.webp" sizes="(max-width: 600px) 181px, 300px" alt="Spinach Bruschetta" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/bruschetta/spinach-br.webp">
+                    <img src="/assets/img/previews/spinach-br-thumb-400.webp"
+                         srcset="/assets/img/previews/spinach-br-thumb-400.webp 400w, /assets/img/previews/spinach-br-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Spinach Bruschetta" width="400" height="304" loading="lazy">
+                </a>
                 <p class="dish-name">Spinach Bruschetta</p>
             </div>
             <div class="gallery-item" id="bacon-bruschetta">
-            <img src="/assets/img/food/bruschetta/bacon-br-thumb.webp" data-full="/assets/img/food/bruschetta/bacon-br.webp" sizes="(max-width: 600px) 181px, 300px" alt="Pesto Bruschetta" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/bruschetta/bacon-br.webp">
+                    <img src="/assets/img/previews/bacon-br-thumb-400.webp"
+                         srcset="/assets/img/previews/bacon-br-thumb-400.webp 400w, /assets/img/previews/bacon-br-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Bacon and Apple Bruschetta" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Bacon and Apple Bruschetta</p>
             </div>
         </div>
 
         <div class="menu-cta">
-            <a href="/wine-tasting.html" class="book-btn" onclick="umami.track('Wine-Tasting-Click')">Discover wine tasting</a>
+            <a href="/wine-tasting.html" class="book-btn" data-track="Wine-Tasting-Click">Discover wine tasting</a>
         </div>
 
         <h2>Chaduna Special</h2>
 
         <div class="gallery-grid">
             <div class="gallery-item" id="tomato-salad">
-                <img src="/assets/img/food/special/tomato-salad-thumb.webp" data-full="/assets/img/food/special/tomato-salad.webp" sizes="(max-width: 600px) 181px, 300px" alt="Tomato Salad" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/special/tomato-salad.webp">
+                    <img src="/assets/img/previews/tomato-salad-thumb-400.webp"
+                         srcset="/assets/img/previews/tomato-salad-thumb-400.webp 400w, /assets/img/previews/tomato-salad-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Tomato Salad" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Tomato Salad</p>
             </div>
             <div class="gallery-item" id="potato-with-bacon">
-                <img src="/assets/img/food/special/potato-thumb.webp" data-full="/assets/img/food/special/potato.webp" sizes="(max-width: 600px) 181px, 300px" alt="Potato with Bacon" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/special/potato.webp">
+                    <img src="/assets/img/previews/potato-thumb-400.webp"
+                         srcset="/assets/img/previews/potato-thumb-400.webp 400w, /assets/img/previews/potato-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Potato with Bacon" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Potato with Bacon</p>
             </div>
-        </div>
-        <div class="gallery-grid">
             <div class="gallery-item" id="veggie-casserole">
-                <img src="/assets/img/food/special/veggie-casserole-thumb.webp" data-full="/assets/img/food/special/veggie-casserole.webp" sizes="(max-width: 600px) 181px, 300px" alt="Veggie Casserole" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/special/veggie-casserole.webp">
+                    <img src="/assets/img/previews/veggie-casserole-thumb-400.webp"
+                         srcset="/assets/img/previews/veggie-casserole-thumb-400.webp 400w, /assets/img/previews/veggie-casserole-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Veggie Casserole" width="400" height="400" loading="lazy">
+                </a>
                 <p class="dish-name">Veggie Casserole</p>
             </div>
+        </div>
+
+        <h2>Dessert</h2>
+        <div class="gallery-grid">
             <div class="gallery-item" id="cannelloni">
-                <img src="/assets/img/food/special/cannelloni-thumb.webp" data-full="/assets/img/food/special/cannelloni.webp" sizes="(max-width: 600px) 181px, 300px" alt="Cannelloni" onclick="openLightbox(this)" width="300" height="200" loading="lazy">
+                <a class="gallery-photo" href="/assets/img/food/special/cannelloni.webp">
+                    <img src="/assets/img/previews/cannelloni-thumb-400.webp"
+                         srcset="/assets/img/previews/cannelloni-thumb-400.webp 400w, /assets/img/previews/cannelloni-thumb-600.webp 600w"
+                         sizes="(max-width: 600px) calc(50vw - 25px), (max-width: 840px) calc((100vw - 80px) / 3), 254px"
+                         alt="Cannelloni" width="400" height="603" loading="lazy">
+                </a>
                 <p class="dish-name">Cannelloni</p>
             </div>
         </div>
     </div>
     </main>
 
-    <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
-        <span class="lightbox-close">&times;</span>
-        <a class="lightbox-prev" onclick="changeImage(-1, event)">&#10094;</a>
-        <a class="lightbox-next" onclick="changeImage(1, event)">&#10095;</a>
-        <img class="lightbox-content" id="lightbox-img" alt="Gallery Image Fullscreen" onclick="toggleZoom(event)" loading="lazy">
-    </div>
-
     <footer class="site-footer">Powered by <a href="https://loom.ge/en?utm_source=chaduna">loom.ge</a></footer>
-
-    <script src="/assets/js/menu.js"></script>
-    <script>
-        let currentImageIndex = 0;
-        const galleryImages = [
-            "/assets/img/food/all-dishes.webp",
-            "/assets/img/food/selection.webp",
-            "/assets/img/food/bruschettas.webp",
-            "/assets/img/food/breakfast/chizhi-bizhi.webp",
-            "/assets/img/food/breakfast/scrambled-eggs.webp",
-            "/assets/img/food/breakfast/frittata.webp",
-            "/assets/img/food/breakfast/syrniki.webp",
-            "/assets/img/food/breakfast/chicken-quesadilla.webp",
-            "/assets/img/food/breakfast/veggie-quesadilla.webp",
-            "/assets/img/food/bruschetta/carrot-br.webp",
-            "/assets/img/food/bruschetta/pesto-br.webp",
-            "/assets/img/food/bruschetta/champignon-br.webp",
-            "/assets/img/food/bruschetta/spinach-br.webp",
-            "/assets/img/food/bruschetta/bacon-br.webp",
-            "/assets/img/food/special/tomato-salad.webp",
-            "/assets/img/food/special/potato.webp",
-            "/assets/img/food/special/veggie-casserole.webp",
-            "/assets/img/food/special/cannelloni.webp",
-        ];
-
-        function openLightbox(img) {
-            const lightbox = document.getElementById('lightbox');
-            const lightboxImg = document.getElementById('lightbox-img');
-            
-            // Use full-size URL from data-full (grid shows thumbnails)
-            const fullPath = img.dataset.full || img.getAttribute('src');
-            currentImageIndex = galleryImages.indexOf(fullPath);
-            if (currentImageIndex === -1) currentImageIndex = 0; // Fallback
-
-            updateLightboxImage();
-            
-            // Reset zoom state
-            resetZoom();
-            
-            lightbox.style.display = 'flex';
-            requestAnimationFrame(() => {
-                lightbox.classList.add('active');
-            });
-            document.body.style.overflow = 'hidden';
-        }
-
-        function updateLightboxImage() {
-            const lightboxImg = document.getElementById('lightbox-img');
-            lightboxImg.src = galleryImages[currentImageIndex];
-        }
-
-        function changeImage(n, event) {
-            if (event) event.stopPropagation();
-            currentImageIndex += n;
-            if (currentImageIndex >= galleryImages.length) {
-                currentImageIndex = 0;
-            } else if (currentImageIndex < 0) {
-                currentImageIndex = galleryImages.length - 1;
-            }
-            updateLightboxImage();
-            resetZoom();
-        }
-
-        function resetZoom() {
-            const lightbox = document.getElementById('lightbox');
-            const lightboxImg = document.getElementById('lightbox-img');
-            lightbox.classList.remove('scroll-mode');
-            lightboxImg.classList.remove('zoomed');
-            lightbox.style.display = 'flex'; // Ensure flex layout for centered image
-        }
-
-        function toggleZoom(event) {
-            event.stopPropagation(); // Prevent closing when clicking image
-            const lightbox = document.getElementById('lightbox');
-            const img = document.getElementById('lightbox-img');
-            
-            if (img.classList.contains('zoomed')) {
-                img.classList.remove('zoomed');
-                lightbox.classList.remove('scroll-mode');
-                lightbox.style.display = 'flex';
-            } else {
-                img.classList.add('zoomed');
-                lightbox.classList.add('scroll-mode');
-                lightbox.style.display = 'block';
-            }
-        }
-
-        function closeLightbox(event) {
-            // Close if clicking background or close button
-            if (event.target.id === 'lightbox' || event.target.classList.contains('lightbox-close') || event.target.closest('.lightbox-close')) {
-                const lightbox = document.getElementById('lightbox');
-                lightbox.classList.remove('active');
-                setTimeout(() => {
-                    lightbox.style.display = 'none';
-                    resetZoom();
-                    document.getElementById('lightbox-img').src = '';
-                }, 300);
-                document.body.style.overflow = '';
-            }
-        }
-        
-        document.addEventListener('keydown', function(event) {
-            const lightbox = document.getElementById('lightbox');
-            if (!lightbox.classList.contains('active')) return;
-
-            if (event.key === "Escape") {
-               closeLightbox({ target: { id: 'lightbox' } });
-            } else if (event.key === "ArrowLeft") {
-                changeImage(-1);
-            } else if (event.key === "ArrowRight") {
-                changeImage(1);
-            }
-        });
-
-        // Touch Swipe Support
-        let touchStartX = 0;
-        let touchEndX = 0;
-
-        const lightbox = document.getElementById('lightbox');
-        lightbox.addEventListener('touchstart', e => {
-            touchStartX = e.changedTouches[0].screenX;
-        });
-
-        lightbox.addEventListener('touchend', e => {
-            touchEndX = e.changedTouches[0].screenX;
-            handleSwipe();
-        });
-
-        function handleSwipe() {
-            const img = document.getElementById('lightbox-img');
-            if (img.classList.contains('zoomed')) return;
-
-            if (touchEndX < touchStartX - 50) { // Swipe Left
-                changeImage(1);
-            }
-            if (touchEndX > touchStartX + 50) { // Swipe Right
-                changeImage(-1);
-            }
-        }
-
-        // Auto-open lightbox if URL has a dish anchor (e.g. gallery.html#chizhi-bizhi)
-        window.addEventListener('DOMContentLoaded', function() {
-            const hash = window.location.hash;
-            if (hash) {
-                const item = document.querySelector(hash);
-                if (item) {
-                    const img = item.querySelector('img');
-                    if (img) openLightbox(img);
-                }
-            }
-        });
-    </script>
-    <script src="/assets/js/burger-menu.js"></script>
+    <script src="/assets/js/burger-menu.js?v=20261216"></script>
 </body>
 </html>

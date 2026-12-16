@@ -1,165 +1,375 @@
-/* ===== WINYL SESSIONS THEME ===== */
-
 /* Winyl Sessions */
 body.menu.winyl-sessions-page {
     background: var(--color-black);
     color: var(--text-light);
+    --winyl-sans: 'Satoshi', system-ui, sans-serif;
+    --winyl-accent: #d67977;
 }
 
-body.winyl-sessions-page .menu-header {
+.winyl-sessions-page .menu-header,
+.winyl-sessions-page .site-footer {
     background: var(--color-black);
-}
-
-body.winyl-sessions-page .burger-btn {
-    color: var(--color-white);
-}
-
-body.winyl-sessions-page .menu-logo {
-    opacity: 1;
-}
-
-body.menu.winyl-sessions-page h2 {
-    display: block;
-    justify-content: initial;
-    align-items: initial;
-    text-align: center;
-    color: var(--color-white);
-    border-bottom-color: var(--winyl-border-subtle);
-}
-
-body.winyl-sessions-page .winyl-title {
-    margin: 22px 0 6px;
-}
-
-body.winyl-sessions-page .intro-text,
-body.winyl-sessions-page .address-text {
     color: var(--text-light);
 }
 
-body.winyl-sessions-page .address-text {
-    text-align: center;
+.winyl-sessions-page .burger-btn,
+.winyl-sessions-page .site-footer a,
+.winyl-wrap h1,
+.winyl-wrap h2,
+.winyl-wrap h3 {
+    color: var(--color-white);
 }
 
-body.winyl-sessions-page .address-text address {
-    color: var(--text-light);
+.winyl-wrap {
+    max-width: 1040px;
+    margin: 0 auto;
 }
 
-body.winyl-sessions-page .winyl-kicker {
-    margin-top: 10px;
-    text-align: center;
-    letter-spacing: 0.08em;
+.winyl-wrap a {
+    text-decoration: none;
+}
+
+.winyl-wrap a:focus-visible {
+    outline: 2px solid var(--winyl-accent);
+    outline-offset: 5px;
+}
+
+.winyl-hero {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    align-items: center;
+    gap: 4%;
+    padding: 24px 0 42px;
+}
+
+.winyl-hero > :first-child {
+    grid-area: 1 / 2;
+    justify-self: center;
+}
+
+.winyl-label {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font: 600 13px/1.4 var(--winyl-sans);
+    letter-spacing: 0.16em;
     text-transform: uppercase;
-    font-size: 13px;
+}
+
+.winyl-label::before {
+    content: '';
+    width: 32px;
+    height: 2px;
+    background: var(--winyl-accent);
+}
+
+.winyl-hero h1 {
+    margin: 14px 0;
+    font-size: clamp(44px, 6.7vw, 80px);
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+    font-weight: 500;
+}
+
+.winyl-lead {
+    font: italic clamp(21px, 2.1vw, 26px)/1.4 var(--font-secondary);
+    text-wrap: balance;
+}
+
+.winyl-status,
+.winyl-date {
+    font: 17px/1.5 var(--winyl-sans);
+}
+
+.winyl-status {
+    margin: 36px 0 14px;
+}
+
+.winyl-telegram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 15px 23px;
+    color: var(--color-black);
+    background: var(--color-white);
+    font: 600 16px/1.25 var(--winyl-sans);
+    transition: background-color var(--transition-fast);
+}
+
+.winyl-telegram:hover {
+    background: #e5d1cb;
+}
+
+/* The label uses the original wordmark. Grooves and reflected light are CSS only. */
+.winyl-record {
+    width: 94%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    position: relative;
+    background:
+        radial-gradient(circle closest-side, transparent 38%, #060606 39% 41%, transparent 42% 56%, #080808 56.2% 57%, transparent 57.4% 72%, #080808 72.2% 73%, transparent 73.4% 86%, #080808 86.2% 87%, transparent 87.4% 97%, #090909 98%),
+        repeating-radial-gradient(circle closest-side, #ffffff0a 0, #0008 1px, transparent 2px, #ffffff08 3px),
+        repeating-conic-gradient(from 12deg, #0c0c0c 0deg, #202020 36deg, #121212 64deg, #0b0b0b 88deg, #363636 118deg, #676767 127deg, #393939 135deg, #171717 151deg, #0c0c0c 180deg);
+    box-shadow: inset 0 0 0 1px #555, inset 0 0 0 4px #111, inset 0 0 0 5px #373737;
+}
+
+.winyl-record::before {
+    content: '';
+    position: absolute;
+    inset: 32%;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #9b333a, #68141b);
+    box-shadow: 0 0 0 2px #111, 0 0 0 3px #ffffff21;
+}
+
+.winyl-record img {
+    position: relative;
+    width: 16%;
+    height: auto;
+}
+
+/* Archive */
+#past-sessions {
+    scroll-margin-top: 66px;
+}
+
+#archive-title {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+}
+
+#archive-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--winyl-border-subtle);
+}
+
+.winyl-archive,
+.winyl-about {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5%;
+}
+
+.winyl-archive {
+    margin-top: 26px;
+    list-style: none;
+}
+
+.winyl-archive a {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 16px;
     color: var(--text-light);
 }
 
-body.winyl-sessions-page .winyl-subkicker {
-    margin-top: 0;
-    margin-bottom: 18px;
-    text-align: center;
-    font-size: 14px;
-    color: var(--text-light);
-    opacity: 0.9;
-}
-
-body.winyl-sessions-page .winyl-hero-copy {
-    font-family: var(--font-secondary);
-    font-size: 20px;
-    line-height: 1.6;
-    margin: 18px auto 18px;
-    max-width: 600px;
-    text-align: center;
-    color: var(--color-white);
-}
-
-body.winyl-sessions-page .winyl-meta {
-    text-align: center;
-    font-family: var(--font-secondary);
-    font-size: 16px;
-    line-height: 1.6;
-    margin-bottom: 28px;
-    color: var(--text-light);
-}
-
-body.winyl-sessions-page .winyl-figure {
-    margin: 28px 0;
-}
-
-body.winyl-sessions-page .winyl-figure img {
-    display: block;
+.winyl-archive img {
+    grid-column: 1 / -1;
     width: 100%;
     height: auto;
-    border: none;
-    background: transparent;
+    aspect-ratio: 5 / 3;
+    object-fit: contain;
 }
 
-body.winyl-sessions-page .winyl-quote {
-    border-left: 2px solid rgba(255, 255, 255, 0.18);
-    padding-left: 16px;
-    margin: 48px 0 34px;
-    color: var(--text-light);
+.winyl-archive h3,
+.winyl-wrap section h2 {
+    font-weight: 500;
+    font-size: clamp(22px, 2.2vw, 28px);
+    line-height: 1.25;
 }
 
-body.winyl-sessions-page .winyl-quote p {
-    font-family: var(--font-secondary);
-    font-size: 18px;
-    line-height: 1.7;
+.winyl-archive time {
+    display: block;
+    margin-top: 6px;
+    font: 16px/1.4 var(--winyl-sans);
 }
 
-body.winyl-sessions-page .winyl-section p {
-    font-family: var(--font-secondary);
-    font-size: 18px;
-    line-height: 1.7;
-    color: var(--text-light);
+.winyl-archive a:hover :is(h3, svg),
+.winyl-back:hover {
+    color: var(--winyl-accent);
+}
+
+.winyl-about,
+.winyl-circle,
+.winyl-location,
+.winyl-notes {
+    border-top: 1px solid var(--winyl-border-subtle);
+    padding-top: 42px;
+}
+
+.winyl-about,
+.winyl-circle,
+.winyl-location {
+    margin-top: 54px;
+}
+
+.winyl-wrap section p {
+    margin-top: 12px;
+    font: 17px/1.6 var(--winyl-sans);
+}
+
+.winyl-location address {
     text-align: center;
+    font: 16px/1.6 var(--winyl-sans);
+    text-wrap: balance;
 }
 
-body.winyl-sessions-page .book-btn {
-    background-color: var(--color-black);
-    border-color: var(--color-white);
-    color: var(--color-white);
-    font-weight: 700;
-}
-
-body.winyl-sessions-page .book-btn:hover {
-    background-color: var(--color-white);
-    color: var(--color-black);
-    border-color: var(--color-white);
-}
-
-body.winyl-sessions-page .book-btn:active {
-    background-color: var(--color-white);
-    color: var(--color-black);
-    border-color: var(--color-white);
-}
-
-body.winyl-sessions-page .book-btn:focus-visible {
-    outline: 2px solid var(--color-white);
-    outline-offset: 3px;
-}
-
-/* Winyl buttons inside .nav-links should not inherit link hover scaling */
-body.winyl-sessions-page .nav-links a.book-btn {
-    font-size: 20px;
-    transform: none;
-}
-
-body.winyl-sessions-page .nav-links a.book-btn:hover {
-    transform: none;
-}
-
-/* Shared wide button option for Winyl pages */
-body.winyl-sessions-page .book-btn--wide {
-    width: 360px;
-    max-width: 100%;
-    box-sizing: border-box;
-}
-
-body.winyl-sessions-page .site-footer {
-    background: var(--color-black);
+/* Individual sessions */
+.winyl-back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    gap: 10px;
+    font: 16px var(--winyl-sans);
     color: var(--text-light);
 }
 
-body.winyl-sessions-page .site-footer a {
-    color: var(--color-accent);
+.winyl-art {
+    width: 100%;
+    height: auto;
+}
+
+.winyl-date {
+    margin-bottom: 22px;
+}
+
+.winyl-notes {
+    display: grid;
+    gap: 30px;
+}
+
+.winyl-notes section,
+.winyl-circle {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 5%;
+}
+
+.winyl-notes section p {
+    margin: 0;
+    font: 19px/1.65 var(--font-secondary);
+}
+
+.winyl-notes h2 {
+    text-wrap: balance;
+}
+
+.winyl-circle {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+}
+
+@media (max-width: 700px) {
+    .winyl-hero {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        text-align: center;
+        padding: 10px 0 32px;
+    }
+
+    .winyl-hero > :first-child {
+        grid-area: auto;
+    }
+
+    .winyl-record {
+        width: clamp(148px, 44vw, 206px);
+    }
+
+    .winyl-label {
+        justify-content: center;
+        font-size: 11px;
+    }
+
+    .winyl-label::before {
+        display: none;
+    }
+
+    .winyl-hero h1 {
+        margin: 8px 0;
+        font-size: clamp(36px, 11.7vw, 56px);
+    }
+
+    .winyl-status {
+        margin: 22px 0 12px;
+    }
+
+    .winyl-archive,
+    .winyl-about,
+    .winyl-notes section,
+    .winyl-circle {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .winyl-archive {
+        margin-top: 6px;
+    }
+
+    .winyl-archive li + li {
+        border-top: 1px solid var(--winyl-border-subtle);
+    }
+
+    .winyl-archive a {
+        grid-template-columns: 31% 1fr auto;
+        gap: 4%;
+        padding: 14px 0;
+    }
+
+    .winyl-archive img {
+        grid-column: auto;
+    }
+
+    .winyl-archive h3 {
+        font-size: clamp(19px, 5.5vw, 24px);
+    }
+
+    .winyl-archive time {
+        font-size: 14px;
+        margin-top: 4px;
+    }
+
+    .winyl-about,
+    .winyl-circle,
+    .winyl-notes,
+    .winyl-location {
+        padding-top: 28px;
+    }
+
+    .winyl-about,
+    .winyl-circle,
+    .winyl-location {
+        margin-top: 24px;
+    }
+
+    .winyl-about,
+    .winyl-circle {
+        gap: 22px;
+    }
+
+    .winyl-art {
+        max-width: 320px;
+    }
+
+    .winyl-date {
+        margin-bottom: 14px;
+        font-size: 15px;
+    }
+
+    .winyl-wrap section p {
+        margin-top: 8px;
+    }
+
+    .winyl-circle {
+        text-align: center;
+        justify-items: center;
+    }
 }

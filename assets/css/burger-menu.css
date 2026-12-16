@@ -1,4 +1,77 @@
+/* Loaded before the first paint, including on pages that defer style.css. */
+.menu-header {
+    background: var(--color-white);
+    padding: 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: var(--z-header-sticky, 100);
+}
+
+.header-left a,
+.header-right .lang-dropbtn,
+.menu-header .burger-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+}
+
+.header-left img {
+    width: 28px;
+    height: 28px;
+    transition: transform var(--transition-fast);
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+/* Home icon swap (header-left only) */
+.header-left a {
+    position: relative;
+    color: inherit;
+}
+
+.header-left .hover-icon {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    opacity: 0;
+    transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.header-left a:hover .normal-icon {
+    opacity: 0;
+}
+
+.header-left a:hover .hover-icon {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.header-left .normal-icon {
+    transition: opacity var(--transition-fast);
+}
+
 /* ===== BURGER MENU SIDEBAR ===== */
+
+html.sidebar-open,
+html.sidebar-open body.landing {
+    overflow: hidden;
+}
+
+.menu-header :is(.header-left a, .burger-btn):focus-visible,
+.burger-sidebar :is(a, button):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
 
 /* Burger button in header */
 .burger-btn {
@@ -30,8 +103,8 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background: var(--overlay-medium);
-    z-index: var(--z-burger-overlay);
+    background: var(--overlay-medium, rgba(0, 0, 0, 0.5));
+    z-index: var(--z-burger-overlay, 200);
 }
 
 .burger-overlay.is-open {
@@ -40,15 +113,17 @@
 
 /* Sidebar panel */
 .burger-sidebar {
-    width: 80vw;
+    width: min(80vw, 360px);
     background: var(--color-white);
-    z-index: var(--z-burger-sidebar);
+    z-index: var(--z-burger-sidebar, 201);
     display: flex;
     flex-direction: column;
-    padding: 10px 32px 12px;
+    padding: 10px 20px 12px;
+    visibility: hidden;
     transform: translateX(100%);
-    transition: transform var(--transition-base);
+    transition: transform var(--transition-base), visibility var(--transition-base);
     overflow-y: auto;
+    overscroll-behavior: contain;
     box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
 }
 
@@ -61,7 +136,16 @@
 }
 
 #burgerSidebar.burger-sidebar.is-open {
+    visibility: visible;
+    /* Make the close button focusable before the slide starts. */
+    transition-property: transform;
     transform: translateX(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .burger-sidebar {
+        transition: none;
+    }
 }
 
 @media (min-width: 768px) {
@@ -76,9 +160,11 @@
     background: none;
     border: none;
     cursor: pointer;
-    padding: 10px 0;
+    width: 44px;
+    min-height: 44px;
     display: flex;
     align-items: center;
+    justify-content: center;
     align-self: flex-end;
     color: var(--color-black);
     line-height: 0;
@@ -95,11 +181,17 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 24px;
-    margin-bottom: 64px;
+    gap: 10px;
+    margin-bottom: 46px;
 }
 
 .burger-nav-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 44px;
+    text-align: center;
     text-decoration: none;
     color: var(--color-black);
     font-family: var(--font-primary);
@@ -113,21 +205,29 @@
     color: var(--color-accent);
 }
 
-.burger-nav--current {
-    color: var(--burger-nav-current) !important;
+.burger-nav-links a[aria-current] {
+    color: var(--color-accent);
+    font-weight: 700;
+}
+
+body.hub-page .burger-nav-links a[aria-current] {
+    color: var(--color-hub-accent);
 }
 
 /* Social icons row */
 .burger-social-icons {
     display: flex;
     justify-content: center;
-    gap: 24px;
-    margin-bottom: 24px;
+    gap: 4px;
+    margin: 0 -12px 14px;
 }
 
 .burger-social-icons a {
     display: flex;
     align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
     color: var(--color-black);
     line-height: 0;
     text-decoration: none;
@@ -168,19 +268,33 @@
 
 .burger-powered {
     margin-top: auto;
+    padding-top: 12px;
     padding-bottom: 4px;
     font-family: system-ui, sans-serif;
     font-size: 11px;
     color: var(--text-muted);
 }
 
-.burger-powered a {
-    color: var(--color-accent);
-    text-decoration: none;
+@media (max-height: 700px) {
+    .burger-close,
+    .burger-nav-links,
+    .burger-social-icons {
+        margin-bottom: 8px;
+    }
+
+    .burger-nav-links {
+        gap: 0;
+    }
+
+    .burger-footer {
+        padding-top: 10px;
+    }
 }
 
-.burger-powered a:hover {
+.burger-powered a {
+    color: var(--color-accent);
     text-decoration: underline;
+    text-underline-offset: 0.15em;
 }
 
 /* Hub page: green hovers — this file loads after style.css; .burger-powered unchanged */

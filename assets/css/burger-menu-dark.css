@@ -16,7 +16,7 @@ body.winyl-sessions-page .burger-close {
 
 body.winyl-sessions-page .burger-close:hover,
 body.winyl-sessions-page .burger-close:focus-visible {
-    color: var(--color-accent);
+    color: var(--winyl-accent);
 }
 
 body.winyl-sessions-page .burger-nav-links a {
@@ -28,8 +28,8 @@ body.winyl-sessions-page .burger-nav-links a:focus-visible {
     color: var(--color-white);
 }
 
-body.winyl-sessions-page .burger-nav--current {
-    color: var(--burger-nav-current) !important;
+body.winyl-sessions-page .burger-nav-links a[aria-current] {
+    color: var(--winyl-accent);
 }
 
 body.winyl-sessions-page .burger-social-icons a {
@@ -38,7 +38,7 @@ body.winyl-sessions-page .burger-social-icons a {
 
 body.winyl-sessions-page .burger-social-icons a:hover,
 body.winyl-sessions-page .burger-social-icons a:focus-visible {
-    color: var(--color-accent);
+    color: var(--winyl-accent);
 }
 
 body.winyl-sessions-page .burger-footer {
@@ -51,6 +51,6 @@ body.winyl-sessions-page .burger-powered {
 }
 
 body.winyl-sessions-page .burger-powered a {
-    color: var(--color-accent);
+    color: var(--winyl-accent);
 }
 
